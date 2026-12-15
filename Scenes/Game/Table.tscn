@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://h4j44k8hewuj"]
 
+[ext_resource type="Texture2D" uid="uid://bhwo7qppv1klw" path="res://Assets/TableBackground.png" id="1_pmmk5"]
+[ext_resource type="PackedScene" uid="uid://bxu4diujwe5rh" path="res://Scenes/Ui/ProposedProject.tscn" id="2_h7oqf"]
+
 [node name="Table" type="Control" unique_id=1348425586]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +10,34 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="BgTexture" type="TextureRect" parent="." unique_id=1125879433]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_pmmk5")
+
+[node name="NewProjects" type="HBoxContainer" parent="." unique_id=1468116698]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="ProposedProject" parent="NewProjects" unique_id=1467498095 instance=ExtResource("2_h7oqf")]
+layout_mode = 2
+
+[node name="ProposedProject2" parent="NewProjects" unique_id=1178904169 instance=ExtResource("2_h7oqf")]
+layout_mode = 2
+
+[node name="ProposedProject3" parent="NewProjects" unique_id=1873602547 instance=ExtResource("2_h7oqf")]
+layout_mode = 2
