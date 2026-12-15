@@ -41,3 +41,8 @@ layout_mode = 2
 
 [node name="ProposedProject3" parent="NewProjects" unique_id=1873602547 instance=ExtResource("2_h7oqf")]
 layout_mode = 2
+
+[node name="ExistingProjects" type="Control" parent="." unique_id=1007881149]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
