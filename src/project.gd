@@ -17,3 +17,15 @@ extends Resource
 @export var rec_defense: int
 @export var rec_logistics: int
 @export var rec_popularity: int
+
+func process_initial_cost():
+    PlayerState.update_values(-initial_cost, 0, 0, 0)
+
+func process_reoccuring_cost():
+    PlayerState.update_values(-reoccuring_cost, 0, 0, 0)
+
+func process_initial_rewards():
+    PlayerState.update_values(initial_money, initial_defense, initial_logistics, initial_popularity)
+
+func process_reoccuring_rewards():
+    PlayerState.update_values(rec_money, rec_defense, rec_logistics, rec_popularity)
