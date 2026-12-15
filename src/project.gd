@@ -18,6 +18,9 @@ extends Resource
 @export var rec_logistics: int
 @export var rec_popularity: int
 
+@export_category("Linked Data")
+@export var news_stories: Array[NewsStory]
+
 func process_initial_cost():
     PlayerState.update_values(-initial_cost, 0, 0, 0)
 

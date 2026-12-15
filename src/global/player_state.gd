@@ -2,7 +2,7 @@ extends Node
 
 var money: int = 50000
 var defense: int = 50
-var logistics: int = 50
+var logistics: int = 2
 var popularity: int = 50
 
 func update_values(money: int, defense: int, logistics: int, popularity: int) -> void:
