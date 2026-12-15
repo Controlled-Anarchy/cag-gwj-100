@@ -1,0 +1,6 @@
+[gd_resource type="Theme" format=3 uid="uid://02cqniaec5y6"]
+
+[ext_resource type="FontFile" uid="uid://dgf03wwnvmxyi" path="res://Theme/Perfect DOS VGA 437 Win.ttf" id="1_jme7d"]
+
+[resource]
+default_font = ExtResource("1_jme7d")

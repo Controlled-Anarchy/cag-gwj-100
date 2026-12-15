@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://bjpixsvdhulla"]
+
+[ext_resource type="Theme" uid="uid://02cqniaec5y6" path="res://Theme/MainTheme.tres" id="1_esexp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r7oj6"]
+bg_color = Color(0.9549667, 0.9591971, 0.8859284, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.4237041, 0.22809553, 0.053182855, 1)
+
+[node name="ProjectFile" type="Control" unique_id=475394671]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1711629861]
+layout_mode = 0
+offset_right = 316.0
+offset_bottom = 325.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_r7oj6")
+
+[node name="MainBody" type="VBoxContainer" parent="PanelContainer" unique_id=1496289080]
+layout_mode = 2
+
+[node name="TopMargin" type="MarginContainer" parent="PanelContainer/MainBody" unique_id=902231495]
+layout_mode = 2
+theme_override_constants/margin_top = 8
+
+[node name="ProjectName" type="Label" parent="PanelContainer/MainBody" unique_id=230097625]
+layout_mode = 2
+theme = ExtResource("1_esexp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Project Name"
+horizontal_alignment = 2
+
+[node name="ProposedBy" type="Label" parent="PanelContainer/MainBody" unique_id=2000444988]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Proposed By: "
+horizontal_alignment = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="PanelContainer/MainBody" unique_id=566358765]
+layout_mode = 2
+theme_override_constants/margin_top = 24
+
+[node name="InvestmentsReq" type="Label" parent="PanelContainer/MainBody" unique_id=1116500197]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Investments Required"
+horizontal_alignment = 1
+
+[node name="InvestmentsDetails" type="HBoxContainer" parent="PanelContainer/MainBody" unique_id=343246411]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="LeftMargin" type="MarginContainer" parent="PanelContainer/MainBody/InvestmentsDetails" unique_id=860014621]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+
+[node name="CostList" type="VBoxContainer" parent="PanelContainer/MainBody/InvestmentsDetails" unique_id=1337310685]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/MainBody/InvestmentsDetails/CostList" unique_id=1178651630]
+layout_mode = 2
+
+[node name="Initial" type="Label" parent="PanelContainer/MainBody/InvestmentsDetails/CostList/HBoxContainer2" unique_id=1199788345]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "Initial Costs:"
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/MainBody/InvestmentsDetails/CostList/HBoxContainer2" unique_id=456375357]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="InitialCosts" type="Label" parent="PanelContainer/MainBody/InvestmentsDetails/CostList/HBoxContainer2" unique_id=1426123687]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "$4,000 - $10,000"
+horizontal_alignment = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="PanelContainer/MainBody/InvestmentsDetails/CostList" unique_id=1764180100]
+layout_mode = 2
+
+[node name="Maintenance" type="Label" parent="PanelContainer/MainBody/InvestmentsDetails/CostList/HBoxContainer3" unique_id=1210295150]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "Maintenance Costs:"
+
+[node name="MarginContainer2" type="MarginContainer" parent="PanelContainer/MainBody/InvestmentsDetails/CostList/HBoxContainer3" unique_id=1850805994]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MaintenanceCosts" type="Label" parent="PanelContainer/MainBody/InvestmentsDetails/CostList/HBoxContainer3" unique_id=1531525322]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "$4,000 - $10,000"
+horizontal_alignment = 2
+
+[node name="RightMargin" type="MarginContainer" parent="PanelContainer/MainBody/InvestmentsDetails" unique_id=657917417]
+layout_mode = 2
+theme_override_constants/margin_right = 4
+
+[node name="MidMargin" type="MarginContainer" parent="PanelContainer/MainBody" unique_id=684835498]
+layout_mode = 2
+theme_override_constants/margin_top = 8
+
+[node name="Projected" type="Label" parent="PanelContainer/MainBody" unique_id=1552068901]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Projected Returns"
+horizontal_alignment = 1
+
+[node name="ProjectedDetails" type="HBoxContainer" parent="PanelContainer/MainBody" unique_id=178209190]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="LeftMargin" type="MarginContainer" parent="PanelContainer/MainBody/ProjectedDetails" unique_id=862119575]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+
+[node name="ReturnList" type="VBoxContainer" parent="PanelContainer/MainBody/ProjectedDetails" unique_id=2014910329]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/MainBody/ProjectedDetails/ReturnList" unique_id=1790954808]
+layout_mode = 2
+
+[node name="FinancialReturn" type="Label" parent="PanelContainer/MainBody/ProjectedDetails/ReturnList/HBoxContainer2" unique_id=825411303]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "Monthly Income:"
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/MainBody/ProjectedDetails/ReturnList/HBoxContainer2" unique_id=1492953752]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ReturnAmount" type="Label" parent="PanelContainer/MainBody/ProjectedDetails/ReturnList/HBoxContainer2" unique_id=1044214728]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "$4,000 - $10,000"
+horizontal_alignment = 2
+
+[node name="RightMargin" type="MarginContainer" parent="PanelContainer/MainBody/ProjectedDetails" unique_id=1689355661]
+layout_mode = 2
+theme_override_constants/margin_right = 4
