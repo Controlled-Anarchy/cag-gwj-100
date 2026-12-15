@@ -18,6 +18,11 @@ config/features=PackedStringArray("4.8", "GL Compatibility")
 
 theme/custom="uid://02cqniaec5y6"
 
+[autoload]
+
+GameManager="*res://src/global/game_manager.gd"
+PlayerState="*uid://ch0lo55mtraab"
+
 [rendering]
 
 textures/canvas_textures/default_texture_filter=0
