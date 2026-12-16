@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://boifoqo6iodsx"]
 
 [ext_resource type="Texture2D" uid="uid://dt5yhn2pdk1m0" path="res://Assets/ProjectFolder.png" id="1_mricv"]
-[ext_resource type="Script" uid="uid://bg8h6xlv1rx1b" path="res://src/Nodes/Ui/project_file_texture.gd" id="2_sxkl8"]
+[ext_resource type="Script" uid="uid://cd3b1ybyktk4f" path="res://src/Nodes/Ui/project_folder_interactible.gd" id="1_sxkl8"]
 
 [sub_resource type="Shader" id="Shader_xudcm"]
 code = "shader_type canvas_item;
@@ -88,26 +88,31 @@ shader_parameter/square_border = true
 shader_parameter/offset = Vector2(0, 0)
 shader_parameter/max_or_add = false
 
-[node name="ExistingProject" type="Control" unique_id=1679553140]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 108.0
-offset_bottom = 116.0
+[node name="ExistingProject" type="VBoxContainer" unique_id=1888052284 node_paths=PackedStringArray("project_text", "folder_texture")]
+anchors_preset = -1
+anchor_right = 0.148
+anchor_bottom = 0.030864198
+alignment = 1
+script = ExtResource("1_sxkl8")
+folder_type = 1
+project_text = NodePath("ProjectName")
+folder_texture = NodePath("Control/ProjectFileTexture")
+metadata/_edit_use_anchors_ = true
 
 [node name="ProjectName" type="Label" parent="." unique_id=1499693164]
-layout_mode = 0
-offset_right = 108.0
-offset_bottom = 16.0
+layout_mode = 2
 text = "Project Name"
+horizontal_alignment = 1
 
-[node name="ProjectFileTexture" type="TextureRect" parent="." unique_id=1259363908]
+[node name="Control" type="Control" parent="." unique_id=1599518970]
+layout_mode = 2
+
+[node name="ProjectFileTexture" type="TextureRect" parent="Control" unique_id=1259363908]
 material = SubResource("ShaderMaterial_hudge")
-layout_mode = 1
-offset_top = 25.0
-offset_right = 108.0
-offset_bottom = 121.0
+layout_mode = 0
+offset_top = 4.0
+offset_right = 170.0
+offset_bottom = 240.0
 pivot_offset_ratio = Vector2(0.5, 0.5)
 texture = ExtResource("1_mricv")
 stretch_mode = 3
-script = ExtResource("2_sxkl8")
-project_type = 1

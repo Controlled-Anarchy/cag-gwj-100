@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bxu4diujwe5rh"]
 
 [ext_resource type="Texture2D" uid="uid://dt5yhn2pdk1m0" path="res://Assets/ProjectFolder.png" id="1_hudge"]
-[ext_resource type="Script" uid="uid://bg8h6xlv1rx1b" path="res://src/Nodes/Ui/project_file_texture.gd" id="3_xudcm"]
+[ext_resource type="Script" uid="uid://cd3b1ybyktk4f" path="res://src/Nodes/Ui/project_folder_interactible.gd" id="1_xudcm"]
 
 [sub_resource type="Shader" id="Shader_xudcm"]
 code = "shader_type canvas_item;
@@ -81,26 +81,50 @@ shader = SubResource("Shader_xudcm")
 shader_parameter/thickness = 0.0
 shader_parameter/ring_count = 16
 shader_parameter/ring_offset = 0.0
-shader_parameter/outline_color = Color(1, 1, 1, 1)
+shader_parameter/outline_color = Color(0, 0, 0, 1)
 shader_parameter/border_clipping_fix = true
 shader_parameter/aspect_ratio = 1.0
 shader_parameter/square_border = true
 shader_parameter/offset = Vector2(0, 0)
 shader_parameter/max_or_add = false
 
-[node name="ProposedProject" type="VBoxContainer" unique_id=1467498095]
-offset_right = 40.0
-offset_bottom = 40.0
-alignment = 1
+[node name="ProposedProject" type="Control" unique_id=566983923 node_paths=PackedStringArray("project_number", "project_text", "folder_texture")]
+layout_mode = 3
+anchor_right = 0.14756945
+anchor_bottom = 0.39506173
+size_flags_horizontal = 3
+script = ExtResource("1_xudcm")
+project_number = NodePath("ProjectNumber")
+project_text = NodePath("ProjectNumber")
+folder_texture = NodePath("ProjectFileTexture")
+metadata/_edit_use_anchors_ = true
 
 [node name="ProjectNumber" type="Label" parent="." unique_id=1499693164]
-layout_mode = 2
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 16.0
 text = "Project 1"
 horizontal_alignment = 1
 
 [node name="ProjectFileTexture" type="TextureRect" parent="." unique_id=1259363908]
 material = SubResource("ShaderMaterial_hudge")
-layout_mode = 2
+layout_mode = 0
+offset_top = 20.0
+offset_right = 170.0
+offset_bottom = 256.0
 texture = ExtResource("1_hudge")
 stretch_mode = 3
-script = ExtResource("3_xudcm")
+
+[node name="ProjectName" type="Label" parent="." unique_id=636531070]
+custom_maximum_size = Vector2(56, -1)
+layout_mode = 1
+anchors_preset = -1
+offset_left = 162.0
+offset_top = 36.0
+offset_right = 243.0
+offset_bottom = 52.0
+rotation = 1.5707964
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 7
+text = "Project Title "
+clip_text = true
