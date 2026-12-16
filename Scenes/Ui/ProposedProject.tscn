@@ -100,7 +100,8 @@ folder_texture = NodePath("ProjectFileTexture")
 metadata/_edit_use_anchors_ = true
 
 [node name="ProjectNumber" type="Label" parent="." unique_id=1499693164]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = -1
 offset_right = 170.0
 offset_bottom = 16.0
 text = "Project 1"
@@ -109,9 +110,9 @@ horizontal_alignment = 1
 [node name="ProjectFileTexture" type="TextureRect" parent="." unique_id=1259363908]
 material = SubResource("ShaderMaterial_hudge")
 layout_mode = 0
-offset_top = 20.0
+offset_top = 1.0
 offset_right = 170.0
-offset_bottom = 256.0
+offset_bottom = 237.0
 texture = ExtResource("1_hudge")
 stretch_mode = 3
 
@@ -119,10 +120,10 @@ stretch_mode = 3
 custom_maximum_size = Vector2(56, -1)
 layout_mode = 1
 anchors_preset = -1
-offset_left = 162.0
-offset_top = 36.0
-offset_right = 243.0
-offset_bottom = 52.0
+offset_left = 155.0
+offset_top = 28.0
+offset_right = 211.0
+offset_bottom = 36.0
 rotation = 1.5707964
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 7
