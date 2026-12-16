@@ -5,4 +5,12 @@
 
 [resource]
 script = ExtResource("2_82klv")
+project_name = "Fazer um jornal do partido"
+project_description = "Um piloto do jornal com diagramação mal feita"
+initial_money = -10
+initial_defense = 1
+initial_logistics = 1
+initial_popularity = 1
+rec_money = 15
+rec_popularity = 3
 metadata/_custom_type_script = "uid://sijqn4evcbk"

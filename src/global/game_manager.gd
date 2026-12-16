@@ -25,13 +25,11 @@ func process_end_of_day() -> void:
 
 func process_active_projects() -> void:
     for project in active_projects:
-        project.process_reoccuring_cost()
         project.process_reoccuring_rewards()
 
 func process_accepted_projects() -> void:
     for project in accepted_projects:
-        project.process_initial_cost()
-        project.process_inital_rewards()
+        project.process_initial_rewards()
         active_projects.append(project)
 
     accepted_projects = []

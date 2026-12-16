@@ -1,3 +1,3 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://etll6jq6as05"]
 
-[node name="Main" type="Node2D"]
+[node name="Main" type="Node2D" unique_id=1140559699]
