@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bhwo7qppv1klw" path="res://Assets/TableBackground.png" id="1_pmmk5"]
 [ext_resource type="PackedScene" uid="uid://bxu4diujwe5rh" path="res://Scenes/Ui/ProposedProject.tscn" id="2_h7oqf"]
-[ext_resource type="Texture2D" uid="uid://buforbi41oihg" path="res://Assets/Briefcase.png" id="3_k4s3q"]
+[ext_resource type="PackedScene" uid="uid://be1lcuaua651o" path="res://Scenes/Ui/BriefcaseInteractible.tscn" id="3_k4s3q"]
 
 [node name="Table" type="Control" unique_id=1348425586]
 layout_mode = 3
@@ -48,6 +48,9 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Briefcase" type="Sprite2D" parent="." unique_id=1536766168]
-position = Vector2(615, 163)
-texture = ExtResource("3_k4s3q")
+[node name="BriefcaseInteractible" parent="." unique_id=1043500981 instance=ExtResource("3_k4s3q")]
+layout_mode = 0
+offset_left = 379.0
+offset_top = 19.0
+offset_right = 379.0
+offset_bottom = 19.0

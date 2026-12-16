@@ -88,14 +88,12 @@ shader_parameter/square_border = true
 shader_parameter/offset = Vector2(0, 0)
 shader_parameter/max_or_add = false
 
-[node name="ProposedProject" type="Control" unique_id=566983923 node_paths=PackedStringArray("project_number", "project_text", "folder_texture")]
+[node name="ProposedProject" type="Control" unique_id=566983923 node_paths=PackedStringArray("folder_texture")]
 layout_mode = 3
 anchor_right = 0.14756945
 anchor_bottom = 0.39506173
 size_flags_horizontal = 3
 script = ExtResource("1_xudcm")
-project_number = NodePath("ProjectNumber")
-project_text = NodePath("ProjectNumber")
 folder_texture = NodePath("ProjectFileTexture")
 metadata/_edit_use_anchors_ = true
 
@@ -104,7 +102,7 @@ layout_mode = 1
 anchors_preset = -1
 offset_right = 170.0
 offset_bottom = 16.0
-text = "Project 1"
+text = "Proposal 1"
 horizontal_alignment = 1
 
 [node name="ProjectFileTexture" type="TextureRect" parent="." unique_id=1259363908]
