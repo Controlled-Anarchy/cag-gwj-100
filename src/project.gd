@@ -2,6 +2,7 @@ class_name Project
 extends Resource
 
 @export var project_name: String
+@export var project_short_name: String
 @export_multiline var project_description: String
 @export var initial_cost: int
 @export var reoccuring_cost: int
