@@ -1,3 +1,13 @@
 [gd_scene format=3 uid="uid://etll6jq6as05"]
 
-[node name="Main" type="Node2D" unique_id=1140559699]
+[ext_resource type="Script" uid="uid://nkob4dwtrxgy" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://h4j44k8hewuj" path="res://Scenes/Game/Table.tscn" id="2_0xm2m"]
+
+[node name="Main" type="Node2D" unique_id=1140559699 node_paths=PackedStringArray("table")]
+script = ExtResource("1_ig7tw")
+table = NodePath("CanvasLayer/Table")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=418044531]
+layer = 0
+
+[node name="Table" parent="CanvasLayer" unique_id=1348425586 instance=ExtResource("2_0xm2m")]

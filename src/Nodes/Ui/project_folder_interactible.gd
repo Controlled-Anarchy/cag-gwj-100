@@ -1,6 +1,12 @@
+class_name ProjectFolderInteractible
 extends Control
 
+var project_data: Project
+
 @export var button: TextureButton
+@export var project_number_label: Label
+@export var project_name_label: Label
+@export var folder_texture: TextureRect
 
 
 func _ready() -> void:
@@ -10,6 +16,12 @@ func _ready() -> void:
 	bitmap.create_from_image_alpha(image, 0.9)
 	button.texture_click_mask = bitmap
 	button.pressed.connect(_on_pressed)
+
+
+func setup(project_number: int, proj_data: Project) -> void:
+	self.project_data = proj_data
+	project_number_label.text = "Proposal %s" % project_number
+	project_name_label.text = proj_data.project_name
 
 
 #TODO: add instancing logic for opening folder views
