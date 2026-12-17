@@ -37,6 +37,7 @@ func process_active_projects() -> void:
 func process_accepted_projects() -> void:
     for project in accepted_projects:
         project.process_initial_rewards()
+        project.process_reoccuring_rewards()
         active_projects.append(project)
 
     accepted_projects = []

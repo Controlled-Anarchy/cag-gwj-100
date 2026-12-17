@@ -6,6 +6,7 @@
 [resource]
 script = ExtResource("2_mrgic")
 project_name = "Reapropriar um prédio abandonado para abrigar trabalhadores de baixa renda"
+project_short_name = "a"
 project_description = "Camarada tesoureiro, venho através deste documento dizer sobre uma oportunidade. Na região dos lagos temos muitos trabalhadores industriais que não tem dinheiro para pagar seus alugueis. Bem perto da fábrica, numa distância andável, fica um antigo prédio da prefeitura. Ele não está apto para a moradia, está abandonado a muitos anos. Conseguimos uma plata baixa do prédio com um camarada engenheiro que trabalha na prefeitura. Ele mesmo já enviou uma proposta de adaptação pra tornar o prédio apto para moradia.
 
 Com algum jogo de cintura conseguiremos construir o bastante pra rapidamente ocuparmos o local. De acordo com o estatuto da cidade imóveis que não cumprem nenhuma função social deveriam ser expropriados pelo estado. O prédio é bem no centro da cidade e a prefeitura está em mals lençois com a população. É uma oportunidade inédita. Conseguiremos abrigar nossos camaradas. Aqueles que morrem dentro da indústria, que se arriscam todos os dias para manter o aço saindo daquela joça. 

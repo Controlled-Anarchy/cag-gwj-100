@@ -7,9 +7,9 @@ extends Resource
 
 @export_category("Initial Cost/Rewards")
 @export var initial_money: int
-@export var initial_defense: int
-@export var initial_logistics: int
-@export var initial_popularity: int
+#@export var initial_defense: int
+#@export var initial_logistics: int
+#@export var initial_popularity: int
 
 @export_category("Reoccuring Cost/Rewards")
 @export var rec_money: int
@@ -21,7 +21,7 @@ extends Resource
 @export var news_stories: Array[NewsStory]
 
 func process_initial_rewards():
-    PlayerState.update_values(initial_money, initial_defense, initial_logistics, initial_popularity)
+    PlayerState.update_values(initial_money, 0, 0, 0)
 
 func process_reoccuring_rewards():
     PlayerState.update_values(rec_money, rec_defense, rec_logistics, rec_popularity)

@@ -6,6 +6,7 @@
 [resource]
 script = ExtResource("2_855me")
 project_name = "Organizar hortas urbanas comunitárias"
+project_short_name = "b"
 project_description = "Camarada tesoureiro, nós da liga camponesa estamos organizando uma atividade e precisamos da sua ajuda. 
 
 Um dos objetivos é também aproriar casa abandonadas em zonas periférias e transformar os terrenos em hortas maiores. 
