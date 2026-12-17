@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://h4j44k8hewuj"]
+
+[ext_resource type="Script" uid="uid://86w0sxgwh1xk" path="res://src/Nodes/Ui/table_interface.gd" id="1_5qj3o"]
+[ext_resource type="Texture2D" uid="uid://bhwo7qppv1klw" path="res://Assets/TableBackground.png" id="1_pls0t"]
+[ext_resource type="PackedScene" uid="uid://bxu4diujwe5rh" path="res://Scenes/Ui/ProjectFolderInteractible.tscn" id="2_5qj3o"]
+[ext_resource type="PackedScene" uid="uid://be1lcuaua651o" path="res://Scenes/Ui/BriefcaseInteractible.tscn" id="3_ojjrl"]
+
+[node name="TableInterface" type="Control" unique_id=1348425586 node_paths=PackedStringArray("tabs_container")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5qj3o")
+tabs_container = NodePath("Tabs")
+
+[node name="BgTexture" type="TextureRect" parent="." unique_id=1125879433]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_pls0t")
+
+[node name="NewProjects" type="HBoxContainer" parent="." unique_id=1468116698]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -279.0
+offset_top = 20.0
+offset_right = 279.0
+offset_bottom = 276.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="ProposedProject" parent="NewProjects" unique_id=1467498095 instance=ExtResource("2_5qj3o")]
+layout_mode = 2
+
+[node name="ProposedProject2" parent="NewProjects" unique_id=1178904169 instance=ExtResource("2_5qj3o")]
+layout_mode = 2
+
+[node name="ProposedProject3" parent="NewProjects" unique_id=1873602547 instance=ExtResource("2_5qj3o")]
+layout_mode = 2
+
+[node name="ExistingProjects" type="Control" parent="." unique_id=1007881149]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BriefcaseInteractible" parent="." unique_id=1043500981 instance=ExtResource("3_ojjrl")]
+layout_mode = 0
+offset_left = 379.0
+offset_top = 19.0
+offset_right = 379.0
+offset_bottom = 19.0
+
+[node name="Tabs" type="HBoxContainer" parent="." unique_id=1481788665]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.425
+anchor_top = 0.263
+anchor_right = 0.45
+anchor_bottom = 0.272
+offset_left = -0.6000061
+offset_top = -1.4240112
+offset_right = 6.1035156e-05
+offset_bottom = -0.25601196
+mouse_filter = 2
+theme_override_constants/separation = 12
+reverse_sort = true

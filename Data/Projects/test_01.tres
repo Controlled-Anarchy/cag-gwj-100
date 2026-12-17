@@ -5,5 +5,5 @@
 
 [resource]
 script = ExtResource("2_1684f")
-project_short_name = "Proj 1"
+project_short_name = "Test Project 1"
 metadata/_custom_type_script = "uid://sijqn4evcbk"

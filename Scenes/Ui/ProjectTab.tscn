@@ -6,16 +6,11 @@
 
 [node name="ProjectTab" type="Control" unique_id=2022362351 node_paths=PackedStringArray("button", "title_label")]
 layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+anchors_preset = 0
 size_flags_horizontal = 3
 script = ExtResource("1_6ftmf")
 button = NodePath("TextureButton")
 title_label = NodePath("ProjectTitle")
-metadata/_edit_use_anchors_ = true
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=614282983]
 layout_mode = 0
