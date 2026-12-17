@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://cmjhonlob31jv"]
 
 [ext_resource type="Script" uid="uid://dq52peojhm0jp" path="res://src/Nodes/Ui/active_projects_folder.gd" id="1_8ltxl"]
-[ext_resource type="Texture2D" uid="uid://b80i7kd8dt7op" path="res://Assets/ActiveProjects/ActiveProjectsRightPageOnly.png" id="1_gt71f"]
+[ext_resource type="Texture2D" uid="uid://bbhgfma2m4pa4" path="res://Assets/ActiveProjects/ActiveProjectsNoPages.png" id="2_wt2ny"]
+[ext_resource type="PackedScene" uid="uid://cugcgbwlu6g3c" path="res://Scenes/Ui/ProjectSheet.tscn" id="3_8ltxl"]
+[ext_resource type="Texture2D" uid="uid://cwa4b7r7a6gv7" path="res://Assets/OpenProjects/PaperClip.png" id="4_ofhfb"]
 
 [node name="ActiveProjectsFolder" type="Control" unique_id=1137035937 node_paths=PackedStringArray("folder_texture", "tabs_container")]
 layout_mode = 3
@@ -18,7 +20,7 @@ tabs_container = NodePath("Tabs")
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("1_gt71f")
+texture = ExtResource("2_wt2ny")
 
 [node name="Tabs" type="VBoxContainer" parent="." unique_id=1323510058]
 layout_mode = 1
@@ -31,3 +33,25 @@ offset_transform_position = Vector2(12, 0)
 mouse_filter = 2
 theme_override_constants/separation = 44
 reverse_sort = true
+
+[node name="PageLocation" type="Control" parent="." unique_id=1302875659]
+layout_mode = 1
+anchor_left = 0.511
+anchor_top = 0.084
+anchor_right = 0.565
+anchor_bottom = 0.089
+
+[node name="ProjectSheet" parent="PageLocation" unique_id=2076227822 instance=ExtResource("3_8ltxl")]
+layout_mode = 1
+
+[node name="Clip" type="TextureRect" parent="." unique_id=1820910797]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.609
+anchor_top = 0.014
+anchor_right = 0.644
+anchor_bottom = 0.029
+offset_right = -5.3199463
+offset_bottom = 92.28
+texture = ExtResource("4_ofhfb")
+stretch_mode = 2

@@ -11,7 +11,15 @@ const PROJECT_TAB_SCENE: PackedScene = preload("uid://c43uk1epfaf71")
 
 func _ready() -> void:
 	var projects: Array[Project] = GameManager.active_projects
+	var tab_number: int = 0
 	for p in projects:
 		var new_tab: Control = PROJECT_TAB_SCENE.instantiate()
 		new_tab.set_title(p.project_short_name)
 		tabs_container.add_child(new_tab)
+		new_tab.button.pressed.connect(_on_tab_button_pressed.bind(tab_number))
+		tab_number += 1
+
+
+func _on_tab_button_pressed(tab_number: int) -> void:
+	var project: Project = GameManager.active_projects[tab_number]
+	print(project.project_short_name)

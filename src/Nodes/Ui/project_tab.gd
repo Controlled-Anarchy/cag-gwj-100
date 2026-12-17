@@ -1,7 +1,10 @@
 extends Control
 
+
+
 @export var button: TextureButton
 @export var title_label: Label
+
 
 func _ready() -> void:
 	var texture: Texture2D = button.texture_normal
