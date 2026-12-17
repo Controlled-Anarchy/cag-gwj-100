@@ -34,3 +34,23 @@ anchor_left = 0.144
 anchor_top = 0.038
 anchor_right = 0.192
 anchor_bottom = 0.846
+
+[node name="LeftText" type="RichTextLabel" parent="." unique_id=1474152579]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.181
+anchor_top = 0.093
+anchor_right = 0.453
+anchor_bottom = 0.74
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RightText" type="RichTextLabel" parent="." unique_id=1878871152]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.515
+anchor_top = 0.099
+anchor_right = 0.785
+anchor_bottom = 0.746
+offset_right = 40.0
+offset_bottom = 40.0

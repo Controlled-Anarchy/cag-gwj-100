@@ -18,7 +18,7 @@ config/features=PackedStringArray("4.8", "GL Compatibility")
 
 GameManager="*res://src/global/game_manager.gd"
 PlayerState="*uid://ch0lo55mtraab"
-GlobalUtilities="*uid://dx8fuhbuvln4t"
+GlobalEvents="*uid://dx8fuhbuvln4t"
 
 [gui]
 

@@ -9,6 +9,11 @@ var current_cycle: int = 1
 var accepted_projects: Array[Project] = []
 var active_projects: Array[Project] = []
 
+
+func _ready() -> void:
+    Input.set_custom_mouse_cursor(Cursors.ARROW)
+
+
 func accept_project(project: Project) -> void:
     accepted_projects.append(project)
 
