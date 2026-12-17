@@ -19,9 +19,6 @@ Para além do custo logístico da movimentação de material de construção ter
 
 Planta Baixa Anexada no projeto."
 initial_money = -1500
-initial_defense = 1
-initial_logistics = 1
-initial_popularity = 3
 rec_money = -1000
 rec_popularity = 1
 metadata/_custom_type_script = "uid://sijqn4evcbk"
