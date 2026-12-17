@@ -1,7 +1,7 @@
 extends Control
 
 @export var button: TextureButton
-
+@export var title_label: Label
 
 func _ready() -> void:
 	var texture: Texture2D = button.texture_normal
@@ -9,4 +9,7 @@ func _ready() -> void:
 	var bitmap: BitMap = BitMap.new()
 	bitmap.create_from_image_alpha(image, 0.9)
 	button.texture_click_mask = bitmap
-	# button.pressed.connect(_on_pressed)
+
+
+func set_title(title: String) -> void:
+	title_label.text = title

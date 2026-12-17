@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bhwo7qppv1klw" path="res://Assets/TableBackground.png" id="1_pmmk5"]
 [ext_resource type="PackedScene" uid="uid://bxu4diujwe5rh" path="res://Scenes/Ui/ProjectFolderInteractible.tscn" id="2_h7oqf"]
 [ext_resource type="PackedScene" uid="uid://be1lcuaua651o" path="res://Scenes/Ui/BriefcaseInteractible.tscn" id="3_k4s3q"]
+[ext_resource type="PackedScene" uid="uid://bc2nvop1kwley" path="res://Scenes/Ui/BriefcaseTab.tscn" id="4_ewnjj"]
 
 [node name="Table" type="Control" unique_id=1348425586]
 layout_mode = 3
@@ -54,3 +55,32 @@ offset_left = 379.0
 offset_top = 19.0
 offset_right = 379.0
 offset_bottom = 19.0
+
+[node name="Tabs" type="HBoxContainer" parent="." unique_id=1481788665]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.423
+anchor_top = 0.25
+anchor_right = 0.852
+anchor_bottom = 0.269
+offset_right = -360.50403
+theme_override_constants/separation = 8
+reverse_sort = true
+
+[node name="BriefcaseTab" parent="Tabs" unique_id=38657572 instance=ExtResource("4_ewnjj")]
+layout_mode = 2
+
+[node name="BriefcaseTab2" parent="Tabs" unique_id=1348814283 instance=ExtResource("4_ewnjj")]
+layout_mode = 2
+
+[node name="BriefcaseTab3" parent="Tabs" unique_id=928870405 instance=ExtResource("4_ewnjj")]
+layout_mode = 2
+
+[node name="BriefcaseTab4" parent="Tabs" unique_id=119452075 instance=ExtResource("4_ewnjj")]
+layout_mode = 2
+
+[node name="BriefcaseTab5" parent="Tabs" unique_id=711207967 instance=ExtResource("4_ewnjj")]
+layout_mode = 2
+
+[node name="BriefcaseTab6" parent="Tabs" unique_id=1347458844 instance=ExtResource("4_ewnjj")]
+layout_mode = 2

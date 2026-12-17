@@ -4,15 +4,18 @@
 [ext_resource type="Script" uid="uid://cq3teodykbelp" path="res://src/Nodes/Ui/project_tab.gd" id="1_6ftmf"]
 [ext_resource type="Texture2D" uid="uid://bavbqhynck8kr" path="res://Assets/ActiveProjects/FolderTabHovered.png" id="2_6ftmf"]
 
-[node name="ProjectTab" type="Control" unique_id=2022362351 node_paths=PackedStringArray("button")]
+[node name="ProjectTab" type="Control" unique_id=2022362351 node_paths=PackedStringArray("button", "title_label")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 3
 script = ExtResource("1_6ftmf")
 button = NodePath("TextureButton")
+title_label = NodePath("ProjectTitle")
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=614282983]
 layout_mode = 0
@@ -20,3 +23,15 @@ offset_right = 40.0
 offset_bottom = 40.0
 texture_normal = ExtResource("1_4rcik")
 texture_hover = ExtResource("2_6ftmf")
+
+[node name="ProjectTitle" type="Label" parent="." unique_id=497128844]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 11.0
+offset_top = 6.0
+offset_right = 66.0
+rotation = 1.5707964
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 7
+text = "Project Title"
+clip_text = true

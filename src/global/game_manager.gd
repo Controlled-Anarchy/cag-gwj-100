@@ -12,6 +12,8 @@ var active_projects: Array[Project] = []
 
 func _ready() -> void:
     Input.set_custom_mouse_cursor(Cursors.ARROW)
+    active_projects.append(load("uid://iko35q7026ba"))
+    active_projects.append(load("uid://ch2oplonlt4sf"))
 
 
 func accept_project(project: Project) -> void:

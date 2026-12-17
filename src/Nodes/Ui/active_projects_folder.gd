@@ -7,3 +7,11 @@ const PROJECT_TAB_SCENE: PackedScene = preload("uid://c43uk1epfaf71")
 
 @export var folder_texture: TextureRect
 @export var tabs_container: VBoxContainer
+
+
+func _ready() -> void:
+	var projects: Array[Project] = GameManager.active_projects
+	for p in projects:
+		var new_tab: Control = PROJECT_TAB_SCENE.instantiate()
+		new_tab.set_title(p.project_short_name)
+		tabs_container.add_child(new_tab)
