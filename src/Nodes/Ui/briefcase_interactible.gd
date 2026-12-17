@@ -11,3 +11,5 @@ func _ready() -> void:
 	button.texture_click_mask = bitmap
 
 #TODO: Add logic for instancing projects scene
+func _on_pressed() -> void:
+	return
