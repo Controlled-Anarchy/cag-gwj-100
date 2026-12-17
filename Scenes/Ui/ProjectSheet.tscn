@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://cugcgbwlu6g3c"]
+
+[ext_resource type="Texture2D" uid="uid://dpfoij0tak8ru" path="res://Assets/OpenProjects/BlankPage.png" id="1_q5kjp"]
+
+[node name="ProjectSheet" type="Control" unique_id=2076227822]
+layout_mode = 3
+anchor_right = 0.31
+anchor_bottom = 0.711
+
+[node name="PaperTexture" type="TextureRect" parent="." unique_id=76908807]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_q5kjp")
+
+[node name="ProjectName" type="Label" parent="." unique_id=1716057280]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.022
+anchor_right = 0.5
+anchor_bottom = 0.03
+offset_bottom = 4.7439995
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="." unique_id=1837875052]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.5
+anchor_right = 0.984
+anchor_bottom = 0.992
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+scroll_active = false
+resize_font_to_fit = true
+maximum_font_size = 16

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://iko35q7026ba"]
+
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/news_story.gd" id="1_dqnfu"]
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/project.gd" id="2_1684f"]
+
+[resource]
+script = ExtResource("2_1684f")
+project_short_name = "Test Project 1"
+metadata/_custom_type_script = "uid://sijqn4evcbk"

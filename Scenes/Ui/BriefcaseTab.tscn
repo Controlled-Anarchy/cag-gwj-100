@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bc2nvop1kwley"]
+
+[ext_resource type="Script" uid="uid://dgwo7clrjdgcl" path="res://src/Nodes/Ui/label_tab.gd" id="1_n51jt"]
+[ext_resource type="Texture2D" uid="uid://sn5m3l80kts7" path="res://Assets/Briefcase/FolderTabRotated.png" id="1_ty1oh"]
+
+[node name="BriefcaseTab" type="Control" unique_id=38657572 node_paths=PackedStringArray("title_label")]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_n51jt")
+title_label = NodePath("ProjectTitle")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=315717266]
+layout_mode = 0
+offset_right = 53.0
+offset_bottom = 7.0
+mouse_filter = 2
+texture = ExtResource("1_ty1oh")
+stretch_mode = 2
+
+[node name="ProjectTitle" type="Label" parent="." unique_id=1817209729]
+layout_mode = 1
+offset_left = 9.0
+offset_top = 1.0
+offset_right = 46.0
+offset_bottom = 7.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 4
+text = "Project Title"
