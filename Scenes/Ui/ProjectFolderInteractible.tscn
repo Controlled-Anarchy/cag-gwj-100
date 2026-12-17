@@ -4,13 +4,15 @@
 [ext_resource type="Texture2D" uid="uid://dt5yhn2pdk1m0" path="res://Assets/ProjectFolder/ProjectFolder.png" id="2_7iw3q"]
 [ext_resource type="Texture2D" uid="uid://b3bq5w4vx31je" path="res://Assets/ProjectFolder/ProjectFolderHovered.png" id="3_c80qo"]
 
-[node name="ProjectFolderInteractible" type="Control" unique_id=566983923 node_paths=PackedStringArray("button")]
+[node name="ProjectFolderInteractible" type="Control" unique_id=566983923 node_paths=PackedStringArray("button", "project_number_label", "project_name_label")]
 layout_mode = 3
 anchor_right = 0.14756945
 anchor_bottom = 0.39506173
 size_flags_horizontal = 3
 script = ExtResource("1_5cc1r")
 button = NodePath("TextureButton")
+project_number_label = NodePath("ProjectNumber")
+project_name_label = NodePath("ProjectName")
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=256053201]
