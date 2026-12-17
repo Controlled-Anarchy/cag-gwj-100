@@ -21,7 +21,7 @@ func _ready() -> void:
 func setup(project_number: int, proj_data: Project) -> void:
 	self.project_data = proj_data
 	project_number_label.text = "Proposal %s" % project_number
-	project_name_label.text = proj_data.project_name
+	project_name_label.text = proj_data.project_short_name
 
 
 #TODO: add instancing logic for opening folder views
