@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bydlqrpuuwey3"]
+
+[ext_resource type="Script" uid="uid://7p6tc344ch51" path="res://src/Nodes/Ui/open_project_folder.gd" id="1_87o0v"]
+[ext_resource type="Texture2D" uid="uid://bx876fgdc3488" path="res://Assets/OpenProjectFolderRightPageOnly.png" id="2_87o0v"]
+
+[node name="OpenProjectFolder" type="Control" unique_id=144718990 node_paths=PackedStringArray("folder_texture")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_87o0v")
+folder_texture = NodePath("FolderTexture")
+
+[node name="FolderTexture" type="TextureRect" parent="." unique_id=2075320681]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_87o0v")
+
+[node name="PageRightZone" type="Control" parent="." unique_id=426778161]
+layout_mode = 1
+anchor_left = 0.795
+anchor_top = 0.038
+anchor_right = 0.865
+anchor_bottom = 0.845
+
+[node name="PageLeftZone" type="Control" parent="." unique_id=1845968029]
+layout_mode = 1
+anchor_left = 0.144
+anchor_top = 0.038
+anchor_right = 0.192
+anchor_bottom = 0.846
