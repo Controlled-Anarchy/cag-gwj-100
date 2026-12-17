@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c43uk1epfaf71"]
+
+[ext_resource type="Texture2D" uid="uid://4l7qgj5x1qf2" path="res://Assets/ActiveProjects/FolderTab.png" id="1_4rcik"]
+[ext_resource type="Script" uid="uid://cq3teodykbelp" path="res://src/Nodes/Ui/project_tab.gd" id="1_6ftmf"]
+[ext_resource type="Texture2D" uid="uid://bavbqhynck8kr" path="res://Assets/ActiveProjects/FolderTabHovered.png" id="2_6ftmf"]
+
+[node name="ProjectTab" type="Control" unique_id=2022362351 node_paths=PackedStringArray("button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6ftmf")
+button = NodePath("TextureButton")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=614282983]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("1_4rcik")
+texture_hover = ExtResource("2_6ftmf")

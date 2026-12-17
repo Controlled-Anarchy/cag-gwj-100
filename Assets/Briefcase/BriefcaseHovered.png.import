@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://buforbi41oihg"
-path="res://.godot/imported/Briefcase.png-952c5d1a0add08a9a120efcaca49df0c.ctex"
+uid="uid://602ht3iyiw5n"
+path="res://.godot/imported/BriefcaseHovered.png-3f606f59faad7645d37786e7bac6e924.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Briefcase.png"
-dest_files=["res://.godot/imported/Briefcase.png-952c5d1a0add08a9a120efcaca49df0c.ctex"]
+source_file="res://Assets/Briefcase/BriefcaseHovered.png"
+dest_files=["res://.godot/imported/BriefcaseHovered.png-3f606f59faad7645d37786e7bac6e924.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dc407p06twd0v"
-path="res://.godot/imported/OpenProjectFolderBothPages.png-5be469a7e05fde2fe1723c96eec380a4.ctex"
+uid="uid://dt5yhn2pdk1m0"
+path="res://.godot/imported/ProjectFolder.png-6b6029c37a5e8ae5e5876ab2fcb28894.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/OpenProjectFolderBothPages.png"
-dest_files=["res://.godot/imported/OpenProjectFolderBothPages.png-5be469a7e05fde2fe1723c96eec380a4.ctex"]
+source_file="res://Assets/ProjectFolder/ProjectFolder.png"
+dest_files=["res://.godot/imported/ProjectFolder.png-6b6029c37a5e8ae5e5876ab2fcb28894.ctex"]
 
 [params]
 

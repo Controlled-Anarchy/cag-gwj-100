@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1tfw0frlgd4q"
-path="res://.godot/imported/RuledPage.png-0a34fcf09f8b10bf0d94ab11a0f70e9d.ctex"
+uid="uid://bx876fgdc3488"
+path="res://.godot/imported/OpenProjectFolderRightPageOnly.png-94587d756c147e6e65a0b571bc1d1f1b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/RuledPage.png"
-dest_files=["res://.godot/imported/RuledPage.png-0a34fcf09f8b10bf0d94ab11a0f70e9d.ctex"]
+source_file="res://Assets/OpenProjects/OpenProjectFolderRightPageOnly.png"
+dest_files=["res://.godot/imported/OpenProjectFolderRightPageOnly.png-94587d756c147e6e65a0b571bc1d1f1b.ctex"]
 
 [params]
 

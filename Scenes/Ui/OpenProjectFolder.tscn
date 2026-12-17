@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bydlqrpuuwey3"]
 
 [ext_resource type="Script" uid="uid://7p6tc344ch51" path="res://src/Nodes/Ui/open_project_folder.gd" id="1_87o0v"]
-[ext_resource type="Texture2D" uid="uid://bx876fgdc3488" path="res://Assets/OpenProjectFolderRightPageOnly.png" id="2_87o0v"]
+[ext_resource type="Texture2D" uid="uid://bx876fgdc3488" path="res://Assets/OpenProjects/OpenProjectFolderRightPageOnly.png" id="2_87o0v"]
 
 [node name="OpenProjectFolder" type="Control" unique_id=144718990 node_paths=PackedStringArray("folder_texture", "page_right_zone", "page_left_zone")]
 layout_mode = 3

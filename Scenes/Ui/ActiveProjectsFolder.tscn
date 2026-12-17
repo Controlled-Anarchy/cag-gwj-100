@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://cmjhonlob31jv"]
+
+[ext_resource type="Script" uid="uid://dq52peojhm0jp" path="res://src/Nodes/Ui/active_projects_folder.gd" id="1_8ltxl"]
+[ext_resource type="Texture2D" uid="uid://b80i7kd8dt7op" path="res://Assets/ActiveProjects/ActiveProjectsRightPageOnly.png" id="1_gt71f"]
+[ext_resource type="PackedScene" uid="uid://c43uk1epfaf71" path="res://Scenes/Ui/ProjectTab.tscn" id="2_wt2ny"]
+
+[node name="ActiveProjectsFolder" type="Control" unique_id=1137035937]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8ltxl")
+
+[node name="FolderTexture" type="TextureRect" parent="." unique_id=319177329]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_gt71f")
+
+[node name="Tabs" type="VBoxContainer" parent="." unique_id=1323510058]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.83400005
+anchor_top = 0.043
+anchor_right = 0.842
+anchor_bottom = 0.827
+offset_left = -0.7680664
+offset_top = -1.8640003
+offset_right = 0.00012207031
+theme_override_constants/separation = 44
+reverse_sort = true
+
+[node name="ProjectTab" parent="Tabs" unique_id=2022362351 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab2" parent="Tabs" unique_id=978463269 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab3" parent="Tabs" unique_id=1887749685 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab4" parent="Tabs" unique_id=410735569 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab5" parent="Tabs" unique_id=2107384648 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab6" parent="Tabs" unique_id=222732227 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab7" parent="Tabs" unique_id=840318954 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab8" parent="Tabs" unique_id=498304054 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab9" parent="Tabs" unique_id=128377292 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab10" parent="Tabs" unique_id=1388996368 instance=ExtResource("2_wt2ny")]
+layout_mode = 2
+
+[node name="ProjectTab11" parent="Tabs" unique_id=665168799 instance=ExtResource("2_wt2ny")]
+layout_mode = 2

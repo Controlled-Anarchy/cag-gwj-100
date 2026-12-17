@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://be1lcuaua651o"]
 
-[ext_resource type="Texture2D" uid="uid://buforbi41oihg" path="res://Assets/Briefcase.png" id="1_dento"]
+[ext_resource type="Texture2D" uid="uid://buforbi41oihg" path="res://Assets/Briefcase/Briefcase.png" id="1_dento"]
 [ext_resource type="Script" uid="uid://bn3yoavprl4x4" path="res://src/Nodes/Ui/briefcase_interactible.gd" id="1_ybxye"]
-[ext_resource type="Texture2D" uid="uid://602ht3iyiw5n" path="res://Assets/BriefcaseHovered.png" id="4_6n7ws"]
+[ext_resource type="Texture2D" uid="uid://602ht3iyiw5n" path="res://Assets/Briefcase/BriefcaseHovered.png" id="4_6n7ws"]
 
 [sub_resource type="BitMap" id="BitMap_gq4sq"]
 
