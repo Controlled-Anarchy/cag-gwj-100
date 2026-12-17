@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://boifoqo6iodsx"]
 
-[ext_resource type="Texture2D" uid="uid://dt5yhn2pdk1m0" path="res://Assets/ProjectFolder.png" id="1_mricv"]
+[ext_resource type="Texture2D" uid="uid://dt5yhn2pdk1m0" path="res://Assets/ProjectFolder/ProjectFolder.png" id="1_mricv"]
 [ext_resource type="Script" uid="uid://cd3b1ybyktk4f" path="res://src/Nodes/Ui/project_folder_interactible.gd" id="1_sxkl8"]
+
 
 [sub_resource type="Shader" id="Shader_xudcm"]
 code = "shader_type canvas_item;

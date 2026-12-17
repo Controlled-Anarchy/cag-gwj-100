@@ -1,19 +1,13 @@
 extends Control
 
-const PASSIVE_SHADER_THICKNESS: float = 0.0
-const HOVERED_SHADER_THICKNESS: float = 2.0
-
-@export var briefcase_texture: TextureRect
+@export var button: TextureButton 
 
 
 func _ready() -> void:
-	briefcase_texture.mouse_entered.connect(_on_mouse_entered)
-	briefcase_texture.mouse_exited.connect(_on_mouse_exited)
+	var texture: Texture2D = button.texture_normal
+	var image: Image = texture.get_image()
+	var bitmap: BitMap = BitMap.new()
+	bitmap.create_from_image_alpha(image, 0.9)
+	button.texture_click_mask = bitmap
 
-
-func _on_mouse_entered() -> void:
-	briefcase_texture.material.set_shader_parameter("thickness", HOVERED_SHADER_THICKNESS)
-
-
-func _on_mouse_exited() -> void:
-	briefcase_texture.material.set_shader_parameter("thickness", PASSIVE_SHADER_THICKNESS)
+#TODO: Add logic for instancing projects scene
