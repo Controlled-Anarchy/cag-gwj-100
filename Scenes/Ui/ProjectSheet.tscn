@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cugcgbwlu6g3c"]
 
 [ext_resource type="Texture2D" uid="uid://dpfoij0tak8ru" path="res://Assets/OpenProjects/BlankPage.png" id="1_q5kjp"]
+[ext_resource type="Texture2D" uid="uid://bgybb6larcw0u" path="res://Assets/PartyLogo.png" id="2_p3ysn"]
 
 [node name="ProjectSheet" type="Control" unique_id=2076227822]
 layout_mode = 3
@@ -16,9 +17,9 @@ texture = ExtResource("1_q5kjp")
 [node name="ProjectName" type="Label" parent="." unique_id=1716057280]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.5
+anchor_left = 0.567
 anchor_top = 0.022
-anchor_right = 0.5
+anchor_right = 0.567
 anchor_bottom = 0.03
 offset_bottom = 4.7439995
 grow_horizontal = 2
@@ -37,3 +38,14 @@ theme_override_colors/default_color = Color(0, 0, 0, 1)
 scroll_active = false
 resize_font_to_fit = true
 maximum_font_size = 16
+
+[node name="Logo" type="TextureRect" parent="." unique_id=880860641]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015
+anchor_top = 0.009
+anchor_right = 0.146
+anchor_bottom = 0.114
+texture = ExtResource("2_p3ysn")
+expand_mode = 3
+stretch_mode = 5
