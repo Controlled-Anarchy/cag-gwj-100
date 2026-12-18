@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://etll6jq6as05"]
 
 [ext_resource type="Script" uid="uid://nkob4dwtrxgy" path="res://main.gd" id="1_ig7tw"]
-[ext_resource type="PackedScene" uid="uid://h4j44k8hewuj" path="res://Scenes/Game/Table.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://h4j44k8hewuj" path="res://Scenes/Game/TableInterface.tscn" id="2_0xm2m"]
 
 [node name="Main" type="Node2D" unique_id=1140559699 node_paths=PackedStringArray("table")]
 script = ExtResource("1_ig7tw")

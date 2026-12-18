@@ -1,3 +1,8 @@
 [gd_scene format=3 uid="uid://bexwupb4a5ghp"]
 
-[node name="NewsMontage" type="Node2D" unique_id=1197757330]
+[ext_resource type="Script" uid="uid://b1xj2t3vlahqv" path="res://Scenes/Game/news_montage.gd" id="1_uikjk"]
+
+[node name="NewsMontage" type="Control" unique_id=1059646528]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_uikjk")

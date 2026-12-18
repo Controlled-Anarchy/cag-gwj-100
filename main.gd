@@ -1,14 +1,12 @@
 extends Node2D
 
-@export var table: Table
-
-var all_projects: GlobalProjectContainer = preload("res://resources/all_projects.tres")
+@export var table: TableInterface
 
 func _ready() -> void:
-	var todays_projects := all_projects.projects[GameManager.current_cycle-1].projects
+	var todays_projects := GameManager.all_projects.get_projects_for_cycle(GameManager.current_cycle)
 	table.set_projects(todays_projects)
 
 
 func _on_day_finished() -> void:
 	GameManager.process_end_of_day()
-	# todo: transition to news scene
+	get_tree().change_scene_to_file("uid://bexwupb4a5ghp")

@@ -1,3 +1,4 @@
+class_name TableInterface
 extends Control
 
 const BRIEFCASE_TAB_SCENE: PackedScene = preload("uid://bc2nvop1kwley")

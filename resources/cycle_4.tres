@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="DayProjectContainer" format=3 uid="uid://vkgurywn1hc8"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_vw0cf"]
+[ext_resource type="Script" uid="uid://d7m4j3knn8n5" path="res://src/resources/day_project_container.gd" id="5_ws5av"]
+
+[resource]
+script = ExtResource("5_ws5av")
+metadata/_custom_type_script = "uid://d7m4j3knn8n5"

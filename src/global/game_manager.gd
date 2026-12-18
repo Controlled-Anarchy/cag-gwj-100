@@ -6,6 +6,8 @@ signal game_finished
 const total_cycles: int = 5
 var current_cycle: int = 1
 
+var all_projects: GlobalProjectContainer = preload("res://resources/all_projects.tres")
+
 var accepted_projects: Array[Project] = []
 var active_projects: Array[Project] = []
 
