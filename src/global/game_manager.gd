@@ -25,7 +25,7 @@ func process_end_of_day() -> void:
     if PlayerState.check_game_over():
         game_over.emit()
     else:
-        if current_cycle >= total_cycles:
+        if current_cycle > total_cycles:
             game_finished.emit()
         else:
             current_cycle += 1
