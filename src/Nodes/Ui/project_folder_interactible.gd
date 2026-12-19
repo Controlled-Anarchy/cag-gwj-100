@@ -1,6 +1,8 @@
 class_name ProjectFolderInteractible
 extends Control
 
+const PROJECT_FOLDER_SCENE: PackedScene = preload("uid://bydlqrpuuwey3")
+
 var project_data: Project
 
 @export var button: TextureButton
@@ -24,6 +26,7 @@ func setup(project_number: int, proj_data: Project) -> void:
 	project_name_label.text = proj_data.project_short_name
 
 
-#TODO: add instancing logic for opening folder views
 func _on_pressed() -> void:
-	print("dispatching element")
+	var open_folder: Control = PROJECT_FOLDER_SCENE.instantiate()
+	open_folder.setup(project_data)
+	GlobalEvents.ui_element_dispatched.emit(open_folder)

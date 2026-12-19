@@ -1,5 +1,7 @@
 extends Control
 
+const ACTIVE_PROJECTS_FOLDER_SCENE: PackedScene = preload("uid://cmjhonlob31jv")
+
 @export var button: TextureButton 
 
 
@@ -9,7 +11,9 @@ func _ready() -> void:
 	var bitmap: BitMap = BitMap.new()
 	bitmap.create_from_image_alpha(image, 0.9)
 	button.texture_click_mask = bitmap
+	button.pressed.connect(_on_pressed)
 
-#TODO: Add logic for instancing projects scene
+
 func _on_pressed() -> void:
-	return
+	var active_projects_folder: Control = ACTIVE_PROJECTS_FOLDER_SCENE.instantiate()
+	GlobalEvents.ui_element_dispatched.emit(active_projects_folder)

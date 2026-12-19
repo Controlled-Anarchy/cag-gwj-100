@@ -9,11 +9,19 @@
 [ext_resource type="Texture2D" uid="uid://6j15nr25yk4h" path="res://Assets/SharedSprites/TruckSprite.png" id="5_0vlhg"]
 [ext_resource type="Texture2D" uid="uid://ddlcdvga50xr3" path="res://Assets/SharedSprites/HeartSprite.png" id="6_hal8j"]
 
-[node name="ProjectSheet" type="Control" unique_id=2076227822]
+[node name="ProjectSheet" type="Control" unique_id=2076227822 node_paths=PackedStringArray("project_name_label", "initial_cost_label", "ongoing_cost_label", "money_effects_container", "defense_effects_container", "logi_effects_container", "popularity_effects_container", "description_label")]
 layout_mode = 3
 anchor_right = 0.31
 anchor_bottom = 0.711
 script = ExtResource("1_0vlhg")
+project_name_label = NodePath("ProjectName")
+initial_cost_label = NodePath("CostsContainer/HBoxContainer/InitialAmount")
+ongoing_cost_label = NodePath("CostsContainer/HBoxContainer2/OngoingAmount")
+money_effects_container = NodePath("ProjectionsContainer/HBoxContainer/Money/Effects")
+defense_effects_container = NodePath("ProjectionsContainer/HBoxContainer/Defense/Effects")
+logi_effects_container = NodePath("ProjectionsContainer/HBoxContainer/Logi/Effects")
+popularity_effects_container = NodePath("ProjectionsContainer/HBoxContainer/Popularity/Effects")
+description_label = NodePath("Description")
 
 [node name="PaperTexture" type="TextureRect" parent="." unique_id=76908807]
 layout_mode = 0
