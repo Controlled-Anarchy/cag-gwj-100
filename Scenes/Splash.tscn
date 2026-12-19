@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://c8vtbtxls4him"]
+
+[ext_resource type="Script" uid="uid://dgdi6ms5vvwyv" path="res://src/Nodes/splash.gd" id="1_q2006"]
+[ext_resource type="Texture2D" uid="uid://br73nnr7slnyn" path="res://Assets/SharedSprites/LargeHeartSprite.png" id="1_y83ar"]
+[ext_resource type="Texture2D" uid="uid://bulk3o5i5j3rp" path="res://Assets/SharedSprites/GodotSprite.png" id="2_q2006"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x35iv"]
+bg_color = Color(0.06303824, 0.06303827, 0.06303819, 1)
+
+[node name="Splash" type="PanelContainer" unique_id=485807938]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_x35iv")
+script = ExtResource("1_q2006")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1724517392]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 21
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer" unique_id=1695918977]
+visible = false
+layout_mode = 2
+theme_override_constants/margin_top = 138
+
+[node name="MadeWith" type="Label" parent="VBoxContainer" unique_id=816976271]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Made With"
+horizontal_alignment = 1
+
+[node name="Love" type="TextureRect" parent="VBoxContainer" unique_id=1695380984]
+layout_mode = 2
+texture = ExtResource("1_y83ar")
+stretch_mode = 3
+
+[node name="And" type="Label" parent="VBoxContainer" unique_id=777868130]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "and"
+horizontal_alignment = 1
+
+[node name="GodotPix" type="TextureRect" parent="VBoxContainer" unique_id=1688825413]
+layout_mode = 2
+texture = ExtResource("2_q2006")
+stretch_mode = 3
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=327248778]
+layout_mode = 2
