@@ -69,7 +69,10 @@ func _process(delta: float) -> void:
 		continue_icon.hide()
 		current_story_index += 1
 		if current_story_index > news_blocks.size() - 1:
-			get_tree().change_scene_to_file("uid://etll6jq6as05")
+			if GameManager.game_over:
+				get_tree().change_scene_to_file("uid://dyktu1bwqygp5") # Change scene to main_menu
+			else:
+				get_tree().change_scene_to_file("uid://etll6jq6as05")
 		else:
 			draw_dialogue(news_blocks[current_story_index])
 

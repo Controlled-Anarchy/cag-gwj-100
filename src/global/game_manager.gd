@@ -10,6 +10,8 @@ var active_projects: Array[Project] = []
 
 var next_news_cycle: Array[NewsStory] = []
 
+var game_over: bool = false
+
 func _ready() -> void:
     Input.set_custom_mouse_cursor(Cursors.ARROW)
     active_projects.append(load("uid://iko35q7026ba"))
@@ -60,9 +62,22 @@ func get_queued_news_stories() -> Array[NewsStory]:
     return stories
 
 func game_lose() -> void:
+    game_over = true
     next_news_cycle = [load("uid://dqp1bw4eru5ss")] # Load game_lose news story
     get_tree().change_scene_to_file("uid://bexwupb4a5ghp") # Change scene to news_montage
 
 func game_win() -> void:
+    game_over = true
     next_news_cycle = [load("uid://dxooli4p5n2o2")] # Load game_win news story
     get_tree().change_scene_to_file("uid://bexwupb4a5ghp") # Change scene to news_montage
+
+func cleanup() -> void:
+    accepted_projects = []
+    active_projects = []
+    next_news_cycle = []
+    current_cycle = 1
+    game_over = false
+
+    push_warning("TODO: Reset player state as well. Need to figure out default values first.")
+
+    get_tree().change_scene_to_file("uid://dyktu1bwqygp5") # Change scene to main_menu
