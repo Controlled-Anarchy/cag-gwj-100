@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://c7uo8pm7uew78"]
+
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_lp1fi"]
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_mrgic"]
+
+[resource]
+script = ExtResource("2_mrgic")
+metadata/_custom_type_script = "uid://sijqn4evcbk"

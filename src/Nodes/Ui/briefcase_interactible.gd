@@ -15,5 +15,6 @@ func _ready() -> void:
 
 
 func _on_pressed() -> void:
-	var active_projects_folder: Control = ACTIVE_PROJECTS_FOLDER_SCENE.instantiate()
-	GlobalEvents.ui_element_dispatched.emit(active_projects_folder)
+	if len(GameManager.active_projects) > 0:
+		var active_projects_folder: Control = ACTIVE_PROJECTS_FOLDER_SCENE.instantiate()
+		GlobalEvents.ui_element_dispatched.emit(active_projects_folder)

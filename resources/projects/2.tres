@@ -1,18 +1,8 @@
-[gd_resource type="Resource" script_class="Project" format=3 uid="uid://daauke8xnua2k"]
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://domqbtgboq3iw"]
 
-[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_4exkd"]
-[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_855me"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_lp1fi"]
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_mrgic"]
 
 [resource]
-script = ExtResource("2_855me")
-project_name = "Organizar hortas urbanas comunitárias"
-project_short_name = "b"
-project_description = "Camarada tesoureiro, nós da liga camponesa estamos organizando uma atividade e precisamos da sua ajuda. 
-
-Um dos objetivos é também aproriar casa abandonadas em zonas periférias e transformar os terrenos em hortas maiores. 
-
-Nós queremos expandir as hortas comunitárias que construímos.  vai possibilitar produzir alguns tipos de alimento que as pessoas de mais baixa renda não conseguem acessar. É uma medida de qualidade de vida."
-initial_money = -5
-rec_money = -5
-rec_popularity = 1
+script = ExtResource("2_mrgic")
 metadata/_custom_type_script = "uid://sijqn4evcbk"

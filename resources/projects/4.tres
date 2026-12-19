@@ -1,26 +1,8 @@
-[gd_resource type="Resource" script_class="Project" format=3 uid="uid://codggxdbpab7e"]
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://duljglf4gf51"]
 
-[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_pnh0u"]
-[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_r5uyf"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_lp1fi"]
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_mrgic"]
 
 [resource]
-script = ExtResource("2_r5uyf")
-project_name = "Criar uma mesh off-line"
-project_description = "Nome da pessoa
-Secretário do Teclas 
-(Tecnologia e Luta de classes)
-
-Camarada tesoureiro, estamos perto da vitória final. Recebemos informação de um camarada do exército e eles estão planejando cortar a internet de diversos membros do partido. Parece que a agência de informação conseguiu rastrear vários de nossos números. 
-
-Nós bolamos um plano que pode ser suficiente. Um dos camaradas do Teclas já trabalhou com tecnologia de redes telefonicas internet. A cmrd acumulou bastante documentos que podemos utilizar. A ideia é bem complexa e de forma simples nós vamos construir uma rede externa à internet. Nós não conseguiremos cubrir todas as pessoas porém conseguiremos atingir quase todos os núcleos do partido. Isso vai permitir que nós continuemos a comunicação sempre que for necessário, independente das condições. Dada a importância deste projeto estamos mantendo isso entre apenas 4 camaradas. 
-
-Algum tempo atrás, com os avanços tecnológicos do partido nós conseguimos juntar uma boa equipe. Nós temos um operacional disposto e um dos membros é um antigo pixador, que está bem acostumado a subir prédios e construções abandonadas. Ele ficará responsável por colocar as antenas nas torres rádio. Isso vai demorar um pouco, uma vez que ele vai precisar viajar e o acesso às torres é controlado. Precisaremos de bastante estratégia. "
-initial_money = -99
-initial_defense = 4
-initial_logistics = 2
-initial_popularity = 10
-rec_money = 1
-rec_defense = 1
-rec_logistics = 1
-rec_popularity = 5
+script = ExtResource("2_mrgic")
 metadata/_custom_type_script = "uid://sijqn4evcbk"

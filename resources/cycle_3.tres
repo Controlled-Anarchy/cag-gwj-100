@@ -1,8 +1,12 @@
 [gd_resource type="Resource" script_class="DayProjectContainer" format=3 uid="uid://d0ho6xvtvkxet"]
 
 [ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_uxg61"]
+[ext_resource type="Resource" uid="uid://cnrpbvlfb2kpf" path="res://resources/projects/7.tres" id="2_fnsvf"]
+[ext_resource type="Resource" uid="uid://cmbu0qhg0dj16" path="res://resources/projects/8.tres" id="3_fcnbx"]
+[ext_resource type="Resource" uid="uid://bwo3r6ew5k5k7" path="res://resources/projects/9.tres" id="4_65brm"]
 [ext_resource type="Script" uid="uid://d7m4j3knn8n5" path="res://src/resources/day_project_container.gd" id="5_wcxb2"]
 
 [resource]
 script = ExtResource("5_wcxb2")
+projects = Array[ExtResource("1_uxg61")]([ExtResource("2_fnsvf"), ExtResource("3_fcnbx"), ExtResource("4_65brm")])
 metadata/_custom_type_script = "uid://d7m4j3knn8n5"

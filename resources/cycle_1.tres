@@ -3,8 +3,8 @@
 [ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_en431"]
 [ext_resource type="Script" uid="uid://d7m4j3knn8n5" path="res://src/resources/day_project_container.gd" id="2_nyyvp"]
 [ext_resource type="Resource" uid="uid://dixqfehkl3fvp" path="res://resources/projects/1.tres" id="2_ymvsw"]
-[ext_resource type="Resource" uid="uid://daauke8xnua2k" path="res://resources/projects/2.tres" id="3_1dn73"]
-[ext_resource type="Resource" uid="uid://cxiktel84nby0" path="res://resources/projects/3.tres" id="4_rygv0"]
+[ext_resource type="Resource" uid="uid://domqbtgboq3iw" path="res://resources/projects/2.tres" id="3_1dn73"]
+[ext_resource type="Resource" uid="uid://chfvwypfbe1b" path="res://resources/projects/3.tres" id="4_rygv0"]
 
 [resource]
 script = ExtResource("2_nyyvp")

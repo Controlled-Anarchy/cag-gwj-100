@@ -20,6 +20,10 @@ GameManager="*res://src/global/game_manager.gd"
 PlayerState="*uid://ch0lo55mtraab"
 GlobalEvents="*uid://dx8fuhbuvln4t"
 
+[display]
+
+window/stretch/mode="viewport"
+
 [gui]
 
 theme/custom="uid://02cqniaec5y6"

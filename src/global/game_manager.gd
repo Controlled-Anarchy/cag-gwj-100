@@ -14,8 +14,8 @@ var game_over: bool = false
 
 func _ready() -> void:
     Input.set_custom_mouse_cursor(Cursors.ARROW)
-    active_projects.append(load("uid://iko35q7026ba"))
-    active_projects.append(load("uid://ch2oplonlt4sf"))
+    # active_projects.append(load("uid://dixqfehkl3fvp"))
+    # active_projects.append(load("uid://domqbtgboq3iw"))
 
 
 func accept_project(project: Project) -> void:

@@ -1,14 +1,8 @@
-[gd_resource type="Resource" script_class="Project" format=3 uid="uid://cxiktel84nby0"]
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://chfvwypfbe1b"]
 
-[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_eb8rc"]
-[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_82klv"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_lp1fi"]
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_mrgic"]
 
 [resource]
-script = ExtResource("2_82klv")
-project_name = "Fazer um jornal do partido"
-project_short_name = "c"
-project_description = "Um piloto do jornal com diagramação mal feita"
-initial_money = -10
-rec_money = 15
-rec_popularity = 3
+script = ExtResource("2_mrgic")
 metadata/_custom_type_script = "uid://sijqn4evcbk"

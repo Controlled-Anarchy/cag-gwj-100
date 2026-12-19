@@ -5,20 +5,4 @@
 
 [resource]
 script = ExtResource("2_mrgic")
-project_name = "Reapropriar um prédio abandonado para abrigar trabalhadores de baixa renda"
-project_short_name = "a"
-project_description = "Camarada tesoureiro, venho através deste documento dizer sobre uma oportunidade. Na região dos lagos temos muitos trabalhadores industriais que não tem dinheiro para pagar seus alugueis. Bem perto da fábrica, numa distância andável, fica um antigo prédio da prefeitura. Ele não está apto para a moradia, está abandonado a muitos anos. Conseguimos uma plata baixa do prédio com um camarada engenheiro que trabalha na prefeitura. Ele mesmo já enviou uma proposta de adaptação pra tornar o prédio apto para moradia.
-
-Com algum jogo de cintura conseguiremos construir o bastante pra rapidamente ocuparmos o local. De acordo com o estatuto da cidade imóveis que não cumprem nenhuma função social deveriam ser expropriados pelo estado. O prédio é bem no centro da cidade e a prefeitura está em mals lençois com a população. É uma oportunidade inédita. Conseguiremos abrigar nossos camaradas. Aqueles que morrem dentro da indústria, que se arriscam todos os dias para manter o aço saindo daquela joça. 
-
-Para além disso nossos companheiros do movimento camponês se disporam a arcar com os custos de material para fornecer alimento utilizando a estrutura existente do prédio. Abaixo dele tem uma área coberta grande que pensamos ocupar com uma feira recorrente. Nós vamos refazer a iluminação e transformar o lugar em um ponto de encontro para os milhares de operários que saem da fábrica todos os dias. O movimento camponês tem fortes laços com diversos trabalhadores dispostos a venderem seus produtos por lá. Espere uma pequena movimentação de dinheiro nesse sentido. 
-
-Os turnos da fábrica são de 7 horas, ter um prédio desse tamanho na porta da fábrica e algumas lojinhas vai movimentar bastante o local. Isso vai fazer ser bem mais difícil a prefeitura tentar retirar os moradores. Também estamos fazendo articulações institucionais para pedir que a prefeitura ceda o espaço abaixo do prédio para fazermos a feira. Esse legitimidade vai ajudar no transporte dos materiais no meio dos produtos da feira. O material de alvenaria vai ser o mais difícil. Encontraremos, porém, um caminho, camarada. Daremos teto aos nossos camaradas mesmo que seja um tijolo de cada vez.
-
-Para além do custo logístico da movimentação de material de construção teremos que fazer algo com a guarda municipal. Uma movimentação desse patamar com certeza vai gerar algum questionamento. 
-
-Planta Baixa Anexada no projeto."
-initial_money = -1500
-rec_money = -1000
-rec_popularity = 1
 metadata/_custom_type_script = "uid://sijqn4evcbk"
