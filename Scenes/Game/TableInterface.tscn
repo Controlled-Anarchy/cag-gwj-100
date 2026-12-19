@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bxu4diujwe5rh" path="res://Scenes/Ui/ProjectFolderInteractible.tscn" id="2_5qj3o"]
 [ext_resource type="PackedScene" uid="uid://be1lcuaua651o" path="res://Scenes/Ui/BriefcaseInteractible.tscn" id="3_ojjrl"]
 
-[node name="TableInterface" type="Control" unique_id=1348425586 node_paths=PackedStringArray("tabs_container")]
+[node name="TableInterface" type="Control" unique_id=1348425586 node_paths=PackedStringArray("project_1", "project_2", "project_3", "tabs_container")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,6 +13,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_5qj3o")
+project_1 = NodePath("NewProjects/ProposedProject")
+project_2 = NodePath("NewProjects/ProposedProject2")
+project_3 = NodePath("NewProjects/ProposedProject3")
 tabs_container = NodePath("Tabs")
 
 [node name="BgTexture" type="TextureRect" parent="." unique_id=1125879433]

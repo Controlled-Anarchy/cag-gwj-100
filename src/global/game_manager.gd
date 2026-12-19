@@ -11,6 +11,7 @@ var all_projects: GlobalProjectContainer = preload("res://resources/all_projects
 var accepted_projects: Array[Project] = []
 var active_projects: Array[Project] = []
 
+var next_news_cycle: Array[NewsStory] = []
 
 func _ready() -> void:
     Input.set_custom_mouse_cursor(Cursors.ARROW)
@@ -40,6 +41,19 @@ func process_accepted_projects() -> void:
     for project in accepted_projects:
         project.process_initial_rewards()
         project.process_reoccuring_rewards()
+
+        for news_story in project.news_stories:
+            next_news_cycle.append(news_story)
+
         active_projects.append(project)
 
     accepted_projects = []
+
+    # Randomize news stories for a bit of flare
+    next_news_cycle.shuffle()
+
+## Get the queued news stories and destroy the queue. 
+func get_queued_news_stories() -> Array[NewsStory]:
+    var stores = next_news_cycle
+    next_news_cycle = []
+    return stores
