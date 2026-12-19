@@ -1,7 +1,8 @@
 ## Pulled from one of my other projects (Date the Creeps) for the sake of getting it up quickly.
 extends Control
 
-var news_stories: Array[NewsStory] = [NewsStory.new("test", "hello world!"), NewsStory.new("test2", "hello world again!"), NewsStory.new("test3", "hello world again again!")]
+var news_stories: Array[NewsStory] = [NewsStory.new("test", "hello world!\nhello test!"), NewsStory.new("test2", "hello world again!"), NewsStory.new("test3", "hello world again again!")]
+var news_blocks: Array[String] = []
 var current_story_index := 0
 
 @export var dialogue_box: RichTextLabel
@@ -67,14 +68,19 @@ func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("ui_accept") and not dialogue_drawing:
 		continue_icon.hide()
 		current_story_index += 1
-		if current_story_index > news_stories.size() - 1:
+		if current_story_index > news_blocks.size() - 1:
 			get_tree().change_scene_to_file("uid://etll6jq6as05")
 		else:
-			draw_dialogue(news_stories[current_story_index].news_content)
+			draw_dialogue(news_blocks[current_story_index])
 
 func _ready() -> void:
 	news_stories = GameManager.get_queued_news_stories()
-	draw_dialogue(news_stories[current_story_index].news_content)
+
+	for story in news_stories:
+		for s in story.news_content.split("\n", false):
+			news_blocks.append(s)
+
+	draw_dialogue(news_blocks[current_story_index])
 
 	# Setup continue icon movement
 	var initial_position := continue_icon.position

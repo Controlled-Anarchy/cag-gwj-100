@@ -1,8 +1,5 @@
 extends Node
 
-signal game_over
-signal game_finished
-
 const total_cycles: int = 5
 var current_cycle: int = 1
 
@@ -25,13 +22,15 @@ func accept_project(project: Project) -> void:
 func process_end_of_day() -> void:
     process_active_projects()
     process_accepted_projects()
+
     if PlayerState.check_game_over():
-        game_over.emit()
+        game_lose()
     else:
         if current_cycle > total_cycles:
-            game_finished.emit()
+            game_win()
         else:
             current_cycle += 1
+            get_tree().change_scene_to_file("uid://bexwupb4a5ghp") # Change scene to news_montage
 
 func process_active_projects() -> void:
     for project in active_projects:
@@ -54,6 +53,16 @@ func process_accepted_projects() -> void:
 
 ## Get the queued news stories and destroy the queue. 
 func get_queued_news_stories() -> Array[NewsStory]:
-    var stores = next_news_cycle
+    var stories = next_news_cycle
     next_news_cycle = []
-    return stores
+    stories.push_front(load("uid://bv047p3tjrss4")) # Load news_intro
+    stories.push_back(load("uid://bfo5ulxrdytqt")) # Load news_outro
+    return stories
+
+func game_lose() -> void:
+    next_news_cycle = [load("uid://dqp1bw4eru5ss")] # Load game_lose news story
+    get_tree().change_scene_to_file("uid://bexwupb4a5ghp") # Change scene to news_montage
+
+func game_win() -> void:
+    next_news_cycle = [load("uid://dxooli4p5n2o2")] # Load game_win news story
+    get_tree().change_scene_to_file("uid://bexwupb4a5ghp") # Change scene to news_montage

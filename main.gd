@@ -9,4 +9,3 @@ func _ready() -> void:
 
 func _on_day_finished() -> void:
 	GameManager.process_end_of_day()
-	get_tree().change_scene_to_file("uid://bexwupb4a5ghp")
