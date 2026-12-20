@@ -19,6 +19,7 @@ func go_to_main_menu() -> void:
 
 func _on_main_menu_exited_tree() -> void:
 	table.set_blur(false)
+	GameManager.start_new_game()
 
 
 func _on_splash_completed() -> void:

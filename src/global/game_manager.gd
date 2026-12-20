@@ -20,6 +20,11 @@ func _ready() -> void:
     Input.set_custom_mouse_cursor(Cursors.ARROW)
 
 
+func start_new_game() -> void:
+    cleanup()
+    new_cycle_started.emit()
+
+
 func accept_project(project: Project) -> void:
     accepted_projects.append(project)
 
@@ -83,4 +88,4 @@ func cleanup() -> void:
 
     push_warning("TODO: Reset player state as well. Need to figure out default values first.")
 
-    get_tree().change_scene_to_file("uid://dyktu1bwqygp5") # Change scene to main_menu
+    # get_tree().change_scene_to_file("uid://dyktu1bwqygp5") # Change scene to main_menu
