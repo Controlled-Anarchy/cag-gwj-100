@@ -14,6 +14,7 @@ func _ready() -> void:
 func go_to_main_menu() -> void:
 	var main_menu: Control = load(MAIN_MENU_PATH).instantiate()
 	main_menu.tree_exited.connect(_on_main_menu_exited_tree)
+	GlobalEvents.ui_element_dispatched.emit(main_menu)
 
 
 func _on_main_menu_exited_tree() -> void:
@@ -23,6 +24,8 @@ func _on_main_menu_exited_tree() -> void:
 func _on_splash_completed() -> void:
 	GlobalEvents.ui_element_removed.emit()
 	GlobalEvents.bgm_started.emit()
+	go_to_main_menu()
+
 
 func _on_day_finished() -> void:
 	GameManager.process_end_of_day()

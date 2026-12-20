@@ -9,7 +9,7 @@ func _ready() -> void:
 
 func _on_element_dispatched(element: Control) -> void:
 	if active_element:
-		return
+		await active_element.tree_exited
 	active_element = element
 	add_child(element)
 

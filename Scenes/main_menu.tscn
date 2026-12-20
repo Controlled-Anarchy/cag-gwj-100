@@ -23,7 +23,7 @@ script = ExtResource("1_28flt")
 start_game = NodePath("Button")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=595036189]
-modulate = Color(1, 0.66999996, 0.66999996, 0.5176471)
+modulate = Color(1, 0.66999996, 0.66999996, 0.73333335)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
