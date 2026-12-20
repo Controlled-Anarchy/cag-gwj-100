@@ -8,6 +8,7 @@ const MAIN_MENU_PATH: String = "uid://dyktu1bwqygp5"
 func _ready() -> void:
 	var splash: Control = load(SPLASH_SCENE_PATH).instantiate()
 	splash.fade_completed.connect(_on_splash_completed)
+	table.set_blur(true)
 	GlobalEvents.ui_element_dispatched.emit(splash)
 
 

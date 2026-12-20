@@ -13,6 +13,7 @@ config_version=5
 config/name="Comrade Treasurer"
 run/main_scene="res://main.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
+config/icon="uid://bgybb6larcw0u"
 
 [autoload]
 
@@ -23,6 +24,7 @@ GlobalEvents="*uid://dx8fuhbuvln4t"
 [display]
 
 window/stretch/mode="viewport"
+window/icon=""
 
 [gui]
 

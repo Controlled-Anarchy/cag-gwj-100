@@ -51,7 +51,7 @@ func process_end_of_day() -> void:
 	if PlayerState.check_game_over():
 		game_lose()
 	else:
-		if current_cycle + 1 == total_cycles:
+		if current_cycle == total_cycles:
 			game_win()
 		else:
 			current_cycle += 1

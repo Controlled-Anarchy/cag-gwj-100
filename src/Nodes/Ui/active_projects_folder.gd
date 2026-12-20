@@ -10,7 +10,7 @@ var projects: Array[Project] = []
 
 
 func _ready() -> void:
-	projects = GameManager.active_projects
+	projects = GameManager.accepted_projects
 	var tab_number: int = 0
 	for p in projects:
 		var new_tab: Control = PROJECT_TAB_SCENE.instantiate()

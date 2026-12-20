@@ -30,6 +30,8 @@ func setup(p_project: Project) -> void:
 				GameManager.accept_project(p_project)
 				GlobalEvents.ui_element_removed.emit()
 	)
+	if GameManager.is_project_accepted(p_project):
+		accept_button.hide()
 
 
 func set_effect_values(type: int, value: int) -> void:
