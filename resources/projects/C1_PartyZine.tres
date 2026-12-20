@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://domqbtgboq3iw"]
+
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_o2ejl"]
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_s42v7"]
+
+[resource]
+script = ExtResource("2_s42v7")
+project_name = "Create a Party Zine"
+project_short_name = "Party Zine"
+cycle_number = 1
+project_description = "Through the creation and maintenance of a Party-wide publication, we can reach out to the proletariat across the country. Newspapers and zines are a proven way of building grassroots movements, and lead to improving our popularity with the people, as well as expanding our logistics networks to move supplies around along with our publication. In short, publishing azine is crucial to any aspiring popular movement.
+
+With this investment, the Party will establish a fund to pay writers as well as hire a salaried editor to ensure the publication communicates the movement’s goals, methods, and benefits clearly and congruently. "
+initial_money = -4000
+rec_money = -3000
+rec_defense = 50
+rec_logistics = 250
+rec_popularity = 1250
+metadata/_custom_type_script = "uid://sijqn4evcbk"

@@ -3,8 +3,10 @@
 [ext_resource type="Script" uid="uid://d7m4j3knn8n5" path="res://src/resources/day_project_container.gd" id="1_o60rs"]
 [ext_resource type="Resource" uid="uid://cepw2nsy438wf" path="res://resources/cycle_1.tres" id="2_eahe8"]
 [ext_resource type="Script" uid="uid://kmr3ekyalo11" path="res://src/resources/global_project_container.gd" id="2_v5rru"]
+[ext_resource type="Resource" uid="uid://bljic2subwrt0" path="res://resources/cycle_2.tres" id="3_u6rrq"]
+[ext_resource type="Resource" uid="uid://d0ho6xvtvkxet" path="res://resources/cycle_3.tres" id="4_1wk3d"]
 
 [resource]
 script = ExtResource("2_v5rru")
-projects = Array[ExtResource("1_o60rs")]([ExtResource("2_eahe8")])
+projects = Array[ExtResource("1_o60rs")]([ExtResource("2_eahe8"), ExtResource("3_u6rrq"), ExtResource("4_1wk3d")])
 metadata/_custom_type_script = "uid://kmr3ekyalo11"

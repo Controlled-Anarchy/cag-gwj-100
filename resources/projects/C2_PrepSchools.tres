@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://duljglf4gf51"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_tkwnf"]
+[ext_resource type="Resource" uid="uid://clgvmwqwxtlvw" path="res://resources/projects/C3_TrainingCenter.tres" id="2_smji3"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="3_l87hk"]
+
+[resource]
+script = ExtResource("1_tkwnf")
+project_name = "Build Popular College Prep Schools"
+project_short_name = "Prep Schools"
+project_description = "Comrade Treasurer, I am the Chair of the Education and Youth Front. Young adults from the outskirts of the Capital are systemically underemployed. The underfunded public school system in the area simply isn’t capable of preparing students for entry into even the federal universities, and private education opportunities are a financial impossibility for any proletariat family.
+This proposed budget, while significant, would establish the first of several planned community-based college preparatory schools using borrowed rooms from neighborhood associations in the slums as well as nearer to the city center. While we are already staffed by volunteer teachers, professors, and university students willing to teach for free at nights and on weekends, the school requires materiel such as whiteboards, desks, a copier, and a small transportation allowance for the volunteers. This represents the opportunity for educating the masses and bringing new people into the Party, while creating the base for future training projects. New generations of comrades are ready for their time, and through this proposal, we can provide."
+initial_money = -7750
+rec_money = -2000
+rec_defense = 150
+rec_logistics = 50
+rec_popularity = 1500
+follow_up_projects = Array[ExtResource("1_tkwnf")]([ExtResource("2_smji3")])
+metadata/_custom_type_script = "uid://sijqn4evcbk"

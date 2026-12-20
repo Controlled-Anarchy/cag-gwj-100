@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://5fg3gvx2flv1"]
+
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_lp1fi"]
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_mrgic"]
+
+[resource]
+script = ExtResource("2_mrgic")
+project_name = "Facilitate the Sale of Artisan Goods"
+project_short_name = "Artisan Goods"
+cycle_number = 2
+project_description = "Comrade Treasurer, this project removes the supermarkets, distributors, and other middlemen that increase the cost of food without leaving a single cent in the hands of growers and producers. By directly connecting settlements and the proletariat in the cities, we can significantly reduce the price of food production and increase the wage rate for producers. 
+
+Using light utility vehicles, returnable plastic bins, and pick-up points in the neighborhoods (connected to community gardens and kitchens, if they are operational), this proposal seeks to create fixed routes between the countryside producers and urban areas. This way, the party breaks the monopoly on supplies during times of scarcity or strikes."
+initial_money = -5000
+rec_money = 15000
+rec_defense = -500
+rec_logistics = 1750
+rec_popularity = 2000
+metadata/_custom_type_script = "uid://sijqn4evcbk"

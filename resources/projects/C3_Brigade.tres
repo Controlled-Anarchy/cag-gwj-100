@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://dpnhm12dn3w1e"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_upe1r"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="2_jyivp"]
+
+[resource]
+script = ExtResource("1_upe1r")
+project_name = "Training Community Response Brigades"
+project_short_name = "Community Response"
+cycle_number = 3
+project_description = "Our country has many chronic problems related to climate and the environment. This generates constant humanitarian crises. Comrade Treasurer, our project aims to prepare a brigade to respond to these tragedies. This involves nursing training and a supply distribution strategy. Specialized teams will be trained throughout the country to respond to tragedies and situations that require special attention. It requires a lot of study and a lot of money for transportation. However, it is a measure that will certainly mobilize many people organically.
+
+We live in uncertain times, and everyone fears becoming a climate refugee. For this reason, we believe that in addition to logistical benefits for the party, this measure will significantly strengthen its base."
+initial_money = 12000
+rec_defense = 500
+rec_logistics = 1750
+rec_popularity = 200
+metadata/_custom_type_script = "uid://sijqn4evcbk"

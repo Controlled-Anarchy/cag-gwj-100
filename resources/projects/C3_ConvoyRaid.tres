@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://spmcmq8n02b5"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_8r52k"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="2_tuh8m"]
+
+[resource]
+script = ExtResource("1_8r52k")
+project_name = "Raiding a Military Convoy"
+project_short_name = "Convoy Raid"
+cycle_number = 3
+project_description = "Comrade, the time for action is fast approaching, and core to that effort, regrettably, will be defending ourselves against the State’s retaliation. We received intelligence that there will be a military logistics convoy passing through a region in our control in two months’ time. Fortunately, our logistics network and guerilla personnel are numerous enough that, with some funding, we should be able to reappropriate these materiel for the people. 
+
+This proposal requires a reasonable up front cost to expand our defense and logistics capabilities significantly. We may lose some hardline pacifists in the action, but movements require some sacrifice. Revolution thus requires action, and the time to act is now. If the State is allowed the first shot, we will forever be on the back foot."
+initial_money = 15000
+rec_defense = 3000
+rec_logistics = 2750
+rec_popularity = -500
+metadata/_custom_type_script = "uid://sijqn4evcbk"

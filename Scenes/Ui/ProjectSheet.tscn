@@ -9,7 +9,15 @@
 [ext_resource type="Texture2D" uid="uid://6j15nr25yk4h" path="res://Assets/SharedSprites/TruckSprite.png" id="5_0vlhg"]
 [ext_resource type="Texture2D" uid="uid://ddlcdvga50xr3" path="res://Assets/SharedSprites/HeartSprite.png" id="6_hal8j"]
 
-[node name="ProjectSheet" type="Control" unique_id=2076227822 node_paths=PackedStringArray("project_name_label", "initial_cost_label", "ongoing_cost_label", "money_effects_container", "defense_effects_container", "logi_effects_container", "popularity_effects_container", "description_label")]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0vlhg"]
+bg_color = Color(0.61, 0.599935, 0.5429, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+
+[node name="ProjectSheet" type="Control" unique_id=2076227822 node_paths=PackedStringArray("project_name_label", "initial_cost_label", "ongoing_cost_label", "money_effects_container", "defense_effects_container", "logi_effects_container", "popularity_effects_container", "description_label", "accept_button")]
 layout_mode = 3
 anchor_right = 0.31
 anchor_bottom = 0.711
@@ -22,6 +30,7 @@ defense_effects_container = NodePath("ProjectionsContainer/HBoxContainer/Defense
 logi_effects_container = NodePath("ProjectionsContainer/HBoxContainer/Logi/Effects")
 popularity_effects_container = NodePath("ProjectionsContainer/HBoxContainer/Popularity/Effects")
 description_label = NodePath("Description")
+accept_button = NodePath("AccepButton")
 
 [node name="PaperTexture" type="TextureRect" parent="." unique_id=76908807]
 layout_mode = 0
@@ -36,12 +45,15 @@ anchor_left = 0.567
 anchor_top = 0.022
 anchor_right = 0.567
 anchor_bottom = 0.03
-offset_bottom = 4.7439995
+offset_left = -143.48703
+offset_right = 154.51297
+offset_bottom = 21.704313
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 18
 text = "This is a project name"
 horizontal_alignment = 1
+resize_font_to_fit = true
 
 [node name="Description" type="RichTextLabel" parent="." unique_id=1837875052]
 layout_mode = 1
@@ -198,9 +210,10 @@ texture = ExtResource("4_0vlhg")
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.239
-anchor_top = 0.399
+anchor_top = 0.369
 anchor_right = 0.784
 anchor_bottom = 0.46
+theme_override_constants/separation = 10
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CostsContainer" unique_id=393233003]
 layout_mode = 2
@@ -245,3 +258,21 @@ default_color = Color(0, 0, 0, 1)
 points = PackedVector2Array(86, 32, 321, 32)
 width = 2.0
 default_color = Color(0, 0, 0, 1)
+
+[node name="AccepButton" type="Button" parent="." unique_id=47220327]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.958
+anchor_right = 0.5
+anchor_bottom = 0.958
+offset_left = -71.5
+offset_top = -12.0
+offset_right = 71.5
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_0vlhg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0vlhg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0vlhg")
+text = "Accept Proposal"

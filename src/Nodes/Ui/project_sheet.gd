@@ -14,12 +14,22 @@ const MINUS_SPRITE: CompressedTexture2D = preload("uid://bemmx7wjvux5y")
 
 @export var description_label: RichTextLabel
 
+@export var accept_button: Button
 
-func setup(project: Project) -> void:
-	project_name_label.text = project.project_name
-	initial_cost_label.text = str(-project.initial_money)
-	ongoing_cost_label.text = str(-project.rec_money)
-	description_label.text = project.project_description
+func setup(p_project: Project) -> void:
+	project_name_label.text = p_project.project_name
+	initial_cost_label.text = "$%s" % str(-p_project.initial_money)
+	ongoing_cost_label.text = "$%s" % str(-p_project.rec_money)
+	description_label.text = p_project.project_description
+	set_effect_values(0, p_project.projected_money)
+	set_effect_values(1, p_project.projected_defense)
+	set_effect_values(2, p_project.projected_logistics)
+	set_effect_values(3, p_project.projected_popularity)
+	accept_button.pressed.connect(
+			func() -> void:
+				GameManager.accept_project(p_project)
+				GlobalEvents.ui_element_removed.emit()
+	)
 
 
 func set_effect_values(type: int, value: int) -> void:

@@ -1,6 +1,7 @@
 extends Node
 
 signal new_cycle_started
+signal projects_updated
 
 const total_cycles: int = 5
 var current_cycle: int = 1
@@ -22,15 +23,26 @@ func _ready() -> void:
 
 func start_new_game() -> void:
     cleanup()
+    PlayerState.set_initial_values()
     new_cycle_started.emit()
 
 
 func accept_project(project: Project) -> void:
+    if is_project_accepted(project):
+        return
+    PlayerState.update_values(project.initial_money, 0, 0, project.money_per_supporter)
     accepted_projects.append(project)
+    projects_updated.emit()
+
+
+func is_project_accepted(project: Project) -> bool:
+    return accepted_projects.has(project)
+
 
 func process_end_of_day() -> void:
     process_active_projects()
     process_accepted_projects()
+    PlayerState.add_money_per_supporter()
 
     if PlayerState.check_game_over():
         game_lose()

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://cmbu0qhg0dj16"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_khbcd"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="2_4nw5e"]
+
+[resource]
+script = ExtResource("1_khbcd")
+project_name = "Develop an Online Donation System"
+project_short_name = "Online Donations"
+cycle_number = 2
+project_description = "Comrade Treasurer, the Party’s growing popularity amongst the people is encouraging, but funding this ongoing effort is becoming more and more difficult through the traditional means. International supporters are also finding it difficult to donate to our cause. Several members have volunteered to build a secure donation portal for domestic and international donors to contribute to the movement. 
+
+This investment proposal includes an initial stipend for the developers and costs for server hardware to keep our portal out of Big Tech’s grasp. With this expense, we can increase the amount of funds provided by our supporters."
+initial_money = -7500
+money_per_supporter = 100
+rec_money = -1000
+metadata/_custom_type_script = "uid://sijqn4evcbk"
