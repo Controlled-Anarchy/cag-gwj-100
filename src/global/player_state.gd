@@ -4,7 +4,7 @@ signal stats_updated
 
 var money: int = 50000
 var defense: int = 50
-var logistics: int = 2
+var logistics: int = 20
 var popularity: int = 50
 var money_per_supporter: int = 100
 
@@ -40,4 +40,11 @@ func add_money_per_supporter() -> void:
 
 
 func check_game_over() -> bool:
+    match GameManager.current_cycle:
+        1:
+            return money <= 0 or defense <= 100 or logistics <= 100 or popularity <= 1000
+        2: 
+            return money <= 0 or defense <= 100 or logistics <= 20 or popularity <= 1500
+        3:
+            return money <= 0 or defense <= 4000 or logistics <= 2200 or popularity <= 2500
     return money <= 0 or defense <= 0 or logistics <= 0 or popularity <= 0

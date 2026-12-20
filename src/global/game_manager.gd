@@ -3,7 +3,7 @@ extends Node
 signal new_cycle_started
 signal projects_updated
 
-const total_cycles: int = 5
+const total_cycles: int = 3
 var current_cycle: int = 1
 
 var all_projects: GlobalProjectContainer = preload("res://resources/all_projects.tres")
@@ -51,7 +51,7 @@ func process_end_of_day() -> void:
 	if PlayerState.check_game_over():
 		game_lose()
 	else:
-		if current_cycle > total_cycles:
+		if current_cycle + 1 == total_cycles:
 			game_win()
 		else:
 			current_cycle += 1
@@ -90,12 +90,16 @@ func get_queued_news_stories() -> Array[NewsStory]:
 func game_lose() -> void:
 	game_over = true
 	next_news_cycle = [core_news.game_lose] # Load game_lose news story
-	GlobalEvents.ui_element_dispatched.emit(load("uid://bi20ew3n3otiw").instantiate()) # Change scene to news_montage 
+	GlobalEvents.ui_element_dispatched.emit(load("res://Scenes/Game/news_montage.tscn").instantiate()) # Change scene to news_montage 
+	await get_tree().create_timer(5.0).timeout
+	get_tree().change_scene_to_file("uid://etll6jq6as05")
 
 func game_win() -> void:
 	game_over = true
 	next_news_cycle = [core_news.game_win] # Load game_win news story
-	GlobalEvents.ui_element_dispatched.emit(load("uid://bi20ew3n3otiw").instantiate()) # Change scene to news_montage
+	GlobalEvents.ui_element_dispatched.emit(load("res://Scenes/Game/news_montage.tscn").instantiate()) # Change scene to news_montage
+	await get_tree().create_timer(5.0).timeout
+	get_tree().change_scene_to_file("uid://etll6jq6as05")
 
 func cleanup() -> void:
 	accepted_projects = []
