@@ -4,8 +4,13 @@
 [ext_resource type="Texture2D" uid="uid://bhwo7qppv1klw" path="res://Assets/TableBackground.png" id="1_pls0t"]
 [ext_resource type="PackedScene" uid="uid://bxu4diujwe5rh" path="res://Scenes/Ui/ProjectFolderInteractible.tscn" id="2_5qj3o"]
 [ext_resource type="PackedScene" uid="uid://be1lcuaua651o" path="res://Scenes/Ui/BriefcaseInteractible.tscn" id="3_ojjrl"]
+[ext_resource type="Shader" uid="uid://ormvquxnn2wy" path="res://Shaders/bg_blur_shader.gdshader" id="5_5qj3o"]
 
-[node name="TableInterface" type="Control" unique_id=1348425586 node_paths=PackedStringArray("project_1", "project_2", "project_3", "tabs_container")]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5qj3o"]
+shader = ExtResource("5_5qj3o")
+shader_parameter/blur = 3.5
+
+[node name="TableInterface" type="Control" unique_id=1348425586 node_paths=PackedStringArray("project_1", "project_2", "project_3", "tabs_container", "blur_filter")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -17,6 +22,7 @@ project_1 = NodePath("NewProjects/ProposedProject")
 project_2 = NodePath("NewProjects/ProposedProject2")
 project_3 = NodePath("NewProjects/ProposedProject3")
 tabs_container = NodePath("Tabs")
+blur_filter = NodePath("Blur")
 
 [node name="BgTexture" type="TextureRect" parent="." unique_id=1125879433]
 layout_mode = 0
@@ -55,6 +61,7 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="BriefcaseInteractible" parent="." unique_id=1043500981 instance=ExtResource("3_ojjrl")]
+visible = false
 layout_mode = 0
 offset_left = 379.0
 offset_top = 19.0
@@ -74,3 +81,13 @@ offset_right = 6.1035156e-05
 offset_bottom = -0.25601196
 mouse_filter = 2
 theme_override_constants/separation = 12
+
+[node name="Blur" type="ColorRect" parent="." unique_id=1734296170]
+material = SubResource("ShaderMaterial_5qj3o")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0)

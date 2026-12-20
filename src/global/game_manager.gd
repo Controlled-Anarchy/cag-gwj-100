@@ -1,5 +1,7 @@
 extends Node
 
+signal new_cycle_started
+
 const total_cycles: int = 5
 var current_cycle: int = 1
 
@@ -14,8 +16,6 @@ var game_over: bool = false
 
 func _ready() -> void:
     Input.set_custom_mouse_cursor(Cursors.ARROW)
-    # active_projects.append(load("uid://dixqfehkl3fvp"))
-    # active_projects.append(load("uid://domqbtgboq3iw"))
 
 
 func accept_project(project: Project) -> void:

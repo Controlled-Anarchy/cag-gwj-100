@@ -6,6 +6,7 @@ const ACTIVE_PROJECTS_FOLDER_SCENE: PackedScene = preload("uid://cmjhonlob31jv")
 
 
 func _ready() -> void:
+	GameManager.new_cycle_started.connect(_on_new_cycle_started)
 	var texture: Texture2D = button.texture_normal
 	var image: Image = texture.get_image()
 	var bitmap: BitMap = BitMap.new()
@@ -18,3 +19,8 @@ func _on_pressed() -> void:
 	if len(GameManager.active_projects) > 0:
 		var active_projects_folder: Control = ACTIVE_PROJECTS_FOLDER_SCENE.instantiate()
 		GlobalEvents.ui_element_dispatched.emit(active_projects_folder)
+
+
+func _on_new_cycle_started() -> void:
+	if not GameManager.active_projects.is_empty():
+		show()

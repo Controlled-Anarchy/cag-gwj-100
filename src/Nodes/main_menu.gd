@@ -1,11 +1,15 @@
 extends Control
 
+@export var start_game: Button
 
-# Called when the node enters the scene tree for the first time.
+var fade_out_tween: Tween
+
 func _ready() -> void:
-	pass # Replace with function body.
+	start_game.pressed.connect(_on_pressed)
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _on_pressed() -> void:
+	fade_out_tween = create_tween()
+	fade_out_tween.tween_property(self, "modulate", Color(Color.WHITE, 0.0), 0.75)
+	await fade_out_tween.finished
+	GlobalEvents.ui_element_removed.emit()

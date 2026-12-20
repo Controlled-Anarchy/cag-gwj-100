@@ -1,10 +1,27 @@
 extends Node2D
 
+const SPLASH_SCENE_PATH: String = "uid://c8vtbtxls4him"
+const MAIN_MENU_PATH: String = "uid://dyktu1bwqygp5"
+
 @export var table: TableInterface
 
 func _ready() -> void:
-	var todays_projects := GameManager.all_projects.get_projects_for_cycle(GameManager.current_cycle)
-	table.set_projects(todays_projects)
+	var splash: Control = load(SPLASH_SCENE_PATH).instantiate()
+	splash.fade_completed.connect(_on_splash_completed)
+	GlobalEvents.ui_element_dispatched.emit(splash)
+
+
+func go_to_main_menu() -> void:
+	var main_menu: Control = load(MAIN_MENU_PATH).instantiate()
+	main_menu.tree_exited.connect(_on_main_menu_exited_tree)
+
+
+func _on_main_menu_exited_tree() -> void:
+	table.set_blur(false)
+
+
+func _on_splash_completed() -> void:
+	GlobalEvents.ui_element_removed.emit()
 	GlobalEvents.bgm_started.emit()
 
 
