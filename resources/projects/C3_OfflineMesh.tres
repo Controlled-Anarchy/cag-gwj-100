@@ -16,4 +16,13 @@ Some time ago, with the Party's technological advancements, we managed to assemb
 
 If the party approves this project, most of the funds will be allocated to transportation and material costs.
 "
+initial_money = -8500
+rec_money = -5500
+rec_defense = 1500
+rec_logistics = 2200
+rec_popularity = 1000
+projected_money = 1
+projected_defense = 4
+projected_logistics = 5
+projected_popularity = 3
 metadata/_custom_type_script = "uid://sijqn4evcbk"

@@ -3,6 +3,12 @@
 [ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_8r52k"]
 [ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="2_tuh8m"]
 
+[sub_resource type="Resource" id="Resource_cj000"]
+script = ExtResource("2_tuh8m")
+news_title = "Revolutionaries Strike Military Convoy"
+news_content = "A regional military convoy was attacked by rebel guerilla's this morning, with all of the vehicles and weapons seized. Military and law enforcement officials have long been concerned about a growing threat from the Left, despite swelling support from the working class. Tensions in the capital are rising as rumors of a crackdown circulate."
+metadata/_custom_type_script = "uid://ckdh7fwxlea5g"
+
 [resource]
 script = ExtResource("1_8r52k")
 project_name = "Raiding a Military Convoy"
@@ -11,8 +17,12 @@ cycle_number = 3
 project_description = "Comrade, the time for action is fast approaching, and core to that effort, regrettably, will be defending ourselves against the State’s retaliation. We received intelligence that there will be a military logistics convoy passing through a region in our control in two months’ time. Fortunately, our logistics network and guerilla personnel are numerous enough that, with some funding, we should be able to reappropriate these materiel for the people. 
 
 This proposal requires a reasonable up front cost to expand our defense and logistics capabilities significantly. We may lose some hardline pacifists in the action, but movements require some sacrifice. Revolution thus requires action, and the time to act is now. If the State is allowed the first shot, we will forever be on the back foot."
-initial_money = 15000
+initial_money = -15000
 rec_defense = 3000
 rec_logistics = 2750
 rec_popularity = -500
+projected_defense = 5
+projected_logistics = 5
+projected_popularity = 2
+news_stories = Array[ExtResource("2_tuh8m")]([SubResource("Resource_cj000")])
 metadata/_custom_type_script = "uid://sijqn4evcbk"

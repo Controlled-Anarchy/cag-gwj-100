@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://bi20ew3n3otiw"]
+[gd_scene format=3 uid="uid://bexwupb4a5ghp"]
 
 [ext_resource type="Script" uid="uid://d4d84y6lr22rk" path="res://src/Nodes/news_montage.gd" id="1_0t785"]
 [ext_resource type="Texture2D" uid="uid://drxn6etas62v8" path="res://Assets/spike.png" id="2_dgfud"]

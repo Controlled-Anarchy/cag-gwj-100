@@ -42,8 +42,7 @@ func set_effect_values(type: int, value: int) -> void:
 	match value:
 		0:
 			for t: TextureRect in effects:
-				t.texture = MINUS_SPRITE
-				t.show()
+				t.hide()
 		1: 
 			effects[0].texture = MINUS_SPRITE
 			effects[0].show()

@@ -12,7 +12,12 @@ project_description = "Comrade, I am the chair of the Defense and Training Front
 
 We need to expand our revolutionary training efforts, bringing organizers from around the country to our core in the Capital’s slums. In coordination with the Education and Youth Front, we propose an expansion to prep schools to accommodate defense, logistics, history, and political education of key organizers to bring back to their localities. "
 initial_money = -15000
-rec_money = -10000
-rec_defense = 450
-rec_logistics = 450
+rec_money = -7500
+rec_defense = 1200
+rec_logistics = 1200
+rec_popularity = 700
+projected_money = 2
+projected_defense = 4
+projected_logistics = 4
+projected_popularity = 3
 metadata/_custom_type_script = "uid://sijqn4evcbk"

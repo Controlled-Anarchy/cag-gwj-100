@@ -3,6 +3,12 @@
 [ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_gjc0g"]
 [ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_d7rtg"]
 
+[sub_resource type="Resource" id="Resource_ojjrl"]
+script = ExtResource("1_gjc0g")
+news_title = "Local Organization Creates Kitchen"
+news_content = "A local political committee has organized a community kitchen to serve the people of Vila Operária. Many have already benefitted from it despite rumors of it's politically radical roots."
+metadata/_custom_type_script = "uid://ckdh7fwxlea5g"
+
 [resource]
 script = ExtResource("2_d7rtg")
 project_name = "Form a Community Kitchen Network"
@@ -14,4 +20,9 @@ initial_money = -1500
 rec_defense = 100
 rec_logistics = 1000
 rec_popularity = 1000
+projected_money = 5
+projected_defense = 3
+projected_logistics = 4
+projected_popularity = 4
+news_stories = Array[ExtResource("1_gjc0g")]([SubResource("Resource_ojjrl")])
 metadata/_custom_type_script = "uid://sijqn4evcbk"

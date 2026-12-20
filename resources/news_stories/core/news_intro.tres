@@ -4,5 +4,5 @@
 
 [resource]
 script = ExtResource("1_7oup7")
-news_content = "intro"
+news_content = "It's News at 11 with some important headlines!"
 metadata/_custom_type_script = "uid://ckdh7fwxlea5g"

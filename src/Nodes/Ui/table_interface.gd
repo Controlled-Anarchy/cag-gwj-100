@@ -10,13 +10,15 @@ const BLUR_AMOUNT: float = 3.5
 @export var project_4: ProjectFolderInteractible
 @export var tabs_container: HBoxContainer
 @export var blur_filter: ColorRect
+@export var finish_cycle: Button
 
 var blur_tween: Tween
-
+var fade_tween: Tween
 
 func _ready() -> void:
 	GameManager.projects_updated.connect(_on_projects_updated)
 	GameManager.new_cycle_started.connect(_on_new_cycle_started)
+	finish_cycle.pressed.connect(_on_budget_pressed)
 
 
 func update_active_projects() -> void:
@@ -37,12 +39,23 @@ func set_projects(projects: Array[Project]) -> void:
 func _on_new_cycle_started() -> void:
 	update_active_projects()
 	var proposed_projects: Array[Project] = GameManager.all_projects.get_projects_for_cycle(GameManager.current_cycle)
-	print(proposed_projects)
 	set_projects(proposed_projects)
+	if fade_tween:
+		fade_tween.kill()
+	fade_tween = create_tween()
+	fade_tween.tween_property(self, "modulate", Color.WHITE, 0.5)
 
 
 func _on_projects_updated() -> void:
 	update_active_projects()
+
+
+func _on_budget_pressed() -> void:
+	GameManager.process_end_of_day()
+	if fade_tween:
+		fade_tween.kill()
+	fade_tween = create_tween()
+	fade_tween.tween_property(self, "modulate", Color.BLACK, 0.5)
 
 
 func set_blur(on: bool) -> void:

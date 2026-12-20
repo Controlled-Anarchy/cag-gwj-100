@@ -3,6 +3,12 @@
 [ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_khbcd"]
 [ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="2_4nw5e"]
 
+[sub_resource type="Resource" id="Resource_6nkvm"]
+script = ExtResource("2_4nw5e")
+news_title = "Local Political Outsiders Take Foreign Money"
+news_content = "A local group accused of being a radical political party has recently begun accepting donations from people outside of the country despite clear laws against accepting foreign donations for political gain. At the moment, it is unclear if this party seeks electoral representation, but if so, prosectors are already poised to take action. "
+metadata/_custom_type_script = "uid://ckdh7fwxlea5g"
+
 [resource]
 script = ExtResource("1_khbcd")
 project_name = "Develop an Online Donation System"
@@ -14,4 +20,6 @@ This investment proposal includes an initial stipend for the developers and cost
 initial_money = -7500
 money_per_supporter = 100
 rec_money = -1000
+projected_money = 5
+news_stories = Array[ExtResource("2_4nw5e")]([SubResource("Resource_6nkvm")])
 metadata/_custom_type_script = "uid://sijqn4evcbk"

@@ -15,4 +15,7 @@ initial_money = -10000
 rec_money = -1000
 rec_defense = 500
 rec_logistics = 700
+projected_money = 2
+projected_defense = 3
+projected_logistics = 4
 metadata/_custom_type_script = "uid://sijqn4evcbk"

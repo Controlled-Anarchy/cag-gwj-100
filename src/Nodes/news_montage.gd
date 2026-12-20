@@ -72,7 +72,8 @@ func _process(delta: float) -> void:
 			if GameManager.game_over:
 				GameManager.cleanup()
 			else:
-				get_tree().change_scene_to_file("uid://etll6jq6as05")
+				GameManager.start_new_cycle()
+				GlobalEvents.ui_element_removed.emit()
 		else:
 			draw_dialogue(news_blocks[current_story_index])
 

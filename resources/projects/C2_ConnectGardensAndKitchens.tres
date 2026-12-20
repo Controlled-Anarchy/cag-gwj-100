@@ -3,6 +3,12 @@
 [ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_lp1fi"]
 [ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_mrgic"]
 
+[sub_resource type="Resource" id="Resource_j1wfd"]
+script = ExtResource("1_lp1fi")
+news_title = "Kitchens and Gardens Team Up"
+news_content = "Community garden and kitchen efforts across the region have increased their partnership recently, increasing the availability of cooked food for the neediest among the people. While some suspect the involvement of radical organizers, most people appreciate the service the gardens and kitchens provide."
+metadata/_custom_type_script = "uid://ckdh7fwxlea5g"
+
 [resource]
 script = ExtResource("2_mrgic")
 project_name = "Facilitate the Sale of Artisan Goods"
@@ -16,4 +22,9 @@ rec_money = 15000
 rec_defense = -500
 rec_logistics = 1750
 rec_popularity = 2000
+projected_money = 5
+projected_defense = 2
+projected_logistics = 4
+projected_popularity = 4
+news_stories = Array[ExtResource("1_lp1fi")]([SubResource("Resource_j1wfd")])
 metadata/_custom_type_script = "uid://sijqn4evcbk"
