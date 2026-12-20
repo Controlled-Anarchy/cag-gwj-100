@@ -70,7 +70,7 @@ func _process(delta: float) -> void:
 		current_story_index += 1
 		if current_story_index > news_blocks.size() - 1:
 			if GameManager.game_over:
-				GameManager.clean_up()
+				GameManager.cleanup()
 			else:
 				get_tree().change_scene_to_file("uid://etll6jq6as05")
 		else:

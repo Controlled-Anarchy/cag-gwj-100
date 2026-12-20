@@ -5,6 +5,8 @@ var current_cycle: int = 1
 
 var all_projects: GlobalProjectContainer = preload("res://resources/all_projects.tres")
 
+var core_news: CoreNews = preload("res://resources/news_stories/core/cores.tres")
+
 var accepted_projects: Array[Project] = []
 var active_projects: Array[Project] = []
 
@@ -32,7 +34,8 @@ func process_end_of_day() -> void:
             game_win()
         else:
             current_cycle += 1
-            get_tree().change_scene_to_file("uid://bexwupb4a5ghp") # Change scene to news_montage
+            # Change scene to news_montage
+            GlobalEvents.ui_element_dispatched.emit(load("uid://bi20ew3n3otiw").instantiate()) # Change scene to news_montage
 
 func process_active_projects() -> void:
     for project in active_projects:
@@ -55,21 +58,21 @@ func process_accepted_projects() -> void:
 
 ## Get the queued news stories and destroy the queue. 
 func get_queued_news_stories() -> Array[NewsStory]:
-    var stories = next_news_cycle
+    var stories = next_news_cycle.duplicate_deep()
     next_news_cycle = []
-    stories.push_front(load("uid://bv047p3tjrss4")) # Load news_intro
-    stories.push_back(load("uid://bfo5ulxrdytqt")) # Load news_outro
+    stories.push_front(core_news.intro) # Load news_intro
+    stories.push_back(core_news.outro) # Load news_outro
     return stories
 
 func game_lose() -> void:
     game_over = true
-    next_news_cycle = [load("uid://dqp1bw4eru5ss")] # Load game_lose news story
-    get_tree().change_scene_to_file("uid://bexwupb4a5ghp") # Change scene to news_montage
+    next_news_cycle = [core_news.game_lose] # Load game_lose news story
+    GlobalEvents.ui_element_dispatched.emit(load("uid://bi20ew3n3otiw").instantiate()) # Change scene to news_montage 
 
 func game_win() -> void:
     game_over = true
-    next_news_cycle = [load("uid://dxooli4p5n2o2")] # Load game_win news story
-    get_tree().change_scene_to_file("uid://bexwupb4a5ghp") # Change scene to news_montage
+    next_news_cycle = [core_news.game_win] # Load game_win news story
+    GlobalEvents.ui_element_dispatched.emit(load("uid://bi20ew3n3otiw").instantiate()) # Change scene to news_montage
 
 func cleanup() -> void:
     accepted_projects = []

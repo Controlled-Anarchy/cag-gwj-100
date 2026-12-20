@@ -4,4 +4,5 @@
 
 [resource]
 script = ExtResource("1_qso1q")
+news_content = "lost"
 metadata/_custom_type_script = "uid://ckdh7fwxlea5g"

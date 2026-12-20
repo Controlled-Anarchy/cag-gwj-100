@@ -7,6 +7,5 @@ func _ready() -> void:
 	table.set_projects(todays_projects)
 	GlobalEvents.bgm_started.emit()
 
-
 func _on_day_finished() -> void:
 	GameManager.process_end_of_day()
