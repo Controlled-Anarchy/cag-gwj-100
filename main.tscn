@@ -17,6 +17,11 @@ layer = 0
 
 [node name="Table" parent="CanvasLayer" unique_id=1348425586 instance=ExtResource("2_0xm2m")]
 
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=314143367]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "test"
+
 [node name="BGMPlayer" type="AudioStreamPlayer" parent="." unique_id=2117938879]
 stream = ExtResource("3_lquwl")
 volume_db = -11.955

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CoreNews" format=3 uid="uid://bnuww2221lbqp"]
+
+[ext_resource type="Script" uid="uid://b715xiu5dwcuh" path="res://src/resources/core_news.gd" id="1_hauek"]
+[ext_resource type="Resource" uid="uid://dqp1bw4eru5ss" path="res://resources/news_stories/core/game_lose.tres" id="1_mukjy"]
+[ext_resource type="Resource" uid="uid://dxooli4p5n2o2" path="res://resources/news_stories/core/game_win.tres" id="2_h1v7p"]
+[ext_resource type="Resource" uid="uid://bv047p3tjrss4" path="res://resources/news_stories/core/news_intro.tres" id="3_5nks0"]
+[ext_resource type="Resource" uid="uid://bfo5ulxrdytqt" path="res://resources/news_stories/core/news_outro.tres" id="4_yr1e0"]
+
+[resource]
+script = ExtResource("1_hauek")
+intro = ExtResource("3_5nks0")
+outro = ExtResource("4_yr1e0")
+game_win = ExtResource("2_h1v7p")
+game_lose = ExtResource("1_mukjy")
+metadata/_custom_type_script = "uid://b715xiu5dwcuh"
