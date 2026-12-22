@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dowj7paoyqyex"
+path="res://.godot/imported/Serjilio - Brazilian Solar Bossa Nova.ogg-368104f2b48c26eaa7cc461fed6ece57.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Audio/Serjilio - Brazilian Solar Bossa Nova.ogg"
+dest_files=["res://.godot/imported/Serjilio - Brazilian Solar Bossa Nova.ogg-368104f2b48c26eaa7cc461fed6ece57.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

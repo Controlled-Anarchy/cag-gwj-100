@@ -1,3 +1,30 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://etll6jq6as05"]
 
-[node name="Main" type="Node2D"]
+[ext_resource type="Script" uid="uid://nkob4dwtrxgy" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://h4j44k8hewuj" path="res://Scenes/Game/TableInterface.tscn" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://cborf1owphwlu" path="res://src/Nodes/bgm_player.gd" id="3_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://bmqc1ugjrlk0c" path="res://Scenes/Ui/Overlay.tscn" id="3_h2yge"]
+[ext_resource type="AudioStream" uid="uid://dowj7paoyqyex" path="res://Assets/Audio/Serjilio - Brazilian Solar Bossa Nova.ogg" id="3_lquwl"]
+[ext_resource type="Script" uid="uid://dw062xt01qhe3" path="res://src/Nodes/sfx_player.gd" id="6_7mycd"]
+[ext_resource type="AudioStream" uid="uid://cui1i6syumw4a" path="res://Assets/Audio/bookFlip1.ogg" id="6_272bh"]
+
+[node name="Main" type="Node2D" unique_id=1140559699 node_paths=PackedStringArray("table")]
+script = ExtResource("1_ig7tw")
+table = NodePath("CanvasLayer/Table")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=418044531]
+layer = 0
+
+[node name="Table" parent="CanvasLayer" unique_id=1348425586 instance=ExtResource("2_0xm2m")]
+
+[node name="BGMPlayer" type="AudioStreamPlayer" parent="." unique_id=2117938879]
+stream = ExtResource("3_lquwl")
+volume_db = -17.685
+parameters/looping = true
+script = ExtResource("3_1bvp3")
+
+[node name="Overlay" parent="." unique_id=1531581661 instance=ExtResource("3_h2yge")]
+
+[node name="SFX" type="AudioStreamPlayer" parent="." unique_id=1104319629]
+stream = ExtResource("6_272bh")
+script = ExtResource("6_7mycd")

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="NewsStory" format=3 uid="uid://dqp1bw4eru5ss"]
+
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_qso1q"]
+
+[resource]
+script = ExtResource("1_qso1q")
+news_title = "Revolutionaries Fail"
+news_content = "After a failed revolution, military and law enforcement crack down across the country, as many are jailed for their participation. Protests rage in the street as activists are met with force in response. Unfortunately, whether due to a lack of funds, logistics, support, or defense, the Party's movement has failed."
+metadata/_custom_type_script = "uid://ckdh7fwxlea5g"

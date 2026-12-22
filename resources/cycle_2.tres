@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DayProjectContainer" format=3 uid="uid://bljic2subwrt0"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_bcw3y"]
+[ext_resource type="Resource" uid="uid://duljglf4gf51" path="res://resources/projects/C2_PrepSchools.tres" id="2_igajl"]
+[ext_resource type="Resource" uid="uid://cmbu0qhg0dj16" path="res://resources/projects/C2_OnlineDonations.tres" id="4_p2mi1"]
+[ext_resource type="Resource" uid="uid://5fg3gvx2flv1" path="res://resources/projects/C2_ConnectGardensAndKitchens.tres" id="4_yqc2j"]
+[ext_resource type="Script" uid="uid://d7m4j3knn8n5" path="res://src/resources/day_project_container.gd" id="5_bpbt5"]
+[ext_resource type="Resource" uid="uid://bwo3r6ew5k5k7" path="res://resources/projects/C2_ImportingRadios.tres" id="5_yqc2j"]
+
+[resource]
+script = ExtResource("5_bpbt5")
+projects = Array[ExtResource("1_bcw3y")]([ExtResource("2_igajl"), ExtResource("4_yqc2j"), ExtResource("4_p2mi1"), ExtResource("5_yqc2j")])
+metadata/_custom_type_script = "uid://d7m4j3knn8n5"

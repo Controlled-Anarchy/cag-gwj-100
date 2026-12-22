@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DayProjectContainer" format=3 uid="uid://cepw2nsy438wf"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_en431"]
+[ext_resource type="Script" uid="uid://d7m4j3knn8n5" path="res://src/resources/day_project_container.gd" id="2_nyyvp"]
+[ext_resource type="Resource" uid="uid://dixqfehkl3fvp" path="res://resources/projects/C1_UrbanGardens.tres" id="2_we36d"]
+[ext_resource type="Resource" uid="uid://domqbtgboq3iw" path="res://resources/projects/C1_PartyZine.tres" id="3_jgdub"]
+[ext_resource type="Resource" uid="uid://cnrpbvlfb2kpf" path="res://resources/projects/C1_SellArtisanGoods.tres" id="4_y28oo"]
+[ext_resource type="Resource" uid="uid://chfvwypfbe1b" path="res://resources/projects/C1_CommunityKitchenNetwork.tres" id="5_3ilbu"]
+
+[resource]
+script = ExtResource("2_nyyvp")
+projects = Array[ExtResource("1_en431")]([ExtResource("2_we36d"), ExtResource("3_jgdub"), ExtResource("4_y28oo"), ExtResource("5_3ilbu")])
+metadata/_custom_type_script = "uid://d7m4j3knn8n5"

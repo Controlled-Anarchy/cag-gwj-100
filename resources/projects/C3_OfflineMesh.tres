@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://b8xf33xwfvbg"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_ontwf"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="2_rvgvh"]
+
+[resource]
+script = ExtResource("1_ontwf")
+project_name = "Developing an Offline Mesh Network"
+project_short_name = "Mesh Network"
+cycle_number = 3
+project_description = "Comrade Treasurer, we are close to final victory. We received information from a comrade in the army and they are planning to cut off the internet for several party members. It seems the intelligence agency has managed to track several of our numbers.
+
+We've devised a plan that might be sufficient. One of our comrades has worked with telephone and internet network technology. The  Defense and Logistics Committee has accumulated a lot of . The idea is quite complex, but simply put, we're going to build a network external to the internet. We won't be able to cover everyone, but we will be able to reach almost all the party's core groups. This will allow us to continue communication whenever necessary, regardless of the conditions. Given the importance of this project, we are keeping it within just four comrades.
+
+Some time ago, with the Party's technological advancements, we managed to assemble a good team. We have a willing operative, and one of the members is a former graffiti artist who is quite used to climbing buildings and abandoned structures. He will be responsible for installing the antennas on the radio towers. This will take some time, since he will need to travel and access to the towers is controlled. We will need a lot of strategy, and certainly a lot of tactics.
+
+If the party approves this project, most of the funds will be allocated to transportation and material costs.
+"
+initial_money = -8500
+rec_money = -5500
+rec_defense = 1500
+rec_logistics = 2200
+rec_popularity = 1000
+projected_money = 1
+projected_defense = 4
+projected_logistics = 5
+projected_popularity = 3
+metadata/_custom_type_script = "uid://sijqn4evcbk"

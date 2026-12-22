@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="NewsStory" format=3 uid="uid://dxooli4p5n2o2"]
+
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_uf4ol"]
+
+[resource]
+script = ExtResource("1_uf4ol")
+news_title = "Revolutionaries Usher in New Era for Working People"
+news_content = "After years of building a popular movement, federal forces were overthrown this morning as a populist Leftist party has given control to the people. Many are excited for the future of our great country!"
+metadata/_custom_type_script = "uid://ckdh7fwxlea5g"

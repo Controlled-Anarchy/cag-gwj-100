@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://clgvmwqwxtlvw"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_7k8ag"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="2_kf3w0"]
+
+[resource]
+script = ExtResource("1_7k8ag")
+project_name = "Incredase Revolutionary Training Programs"
+project_short_name = "Training Programs"
+cycle_number = 2
+project_description = "Comrade, I am the chair of the Defense and Training Front. Our movement is rapidly growing in the streets, the gardens, and the country-side. This is encouraging beyond words, but many of these good people act on impulse, and grassroots centers of the movement are growing more disparate by the week. Without a way of unifying the movement, its methods, and messaging, the first wave of State repression will bring the entire organization down. 
+
+We need to expand our revolutionary training efforts, bringing organizers from around the country to our core in the Capital’s slums. In coordination with the Education and Youth Front, we propose an expansion to prep schools to accommodate defense, logistics, history, and political education of key organizers to bring back to their localities. "
+initial_money = -15000
+rec_money = -7500
+rec_defense = 1200
+rec_logistics = 1200
+rec_popularity = 700
+projected_money = 2
+projected_defense = 4
+projected_logistics = 4
+projected_popularity = 3
+metadata/_custom_type_script = "uid://sijqn4evcbk"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://bwo3r6ew5k5k7"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_hje0w"]
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="2_obvt0"]
+
+[resource]
+script = ExtResource("1_hje0w")
+project_name = "Importing Radios from China"
+project_short_name = "Radio Import"
+cycle_number = 2
+project_description = "Comrade Treasurer, I am the chair of the Logistics Committee. With the real risk of network outages and cell phone line tracking, relying solely on the goodwill of those companies is tactical suicide. Those on the street picketing, handing out leaflets, or on watch need to communicate in real time without leaving a trace of cell towers. The cheapest solution is to import a batch of VHF/UHF portable radios directly from Chinese suppliers. Buying them domestically would cost three times as much and leave an easy trail of invoices with the comrades' tax identification numbers. The plan is to split the purchase into several small orders to the addresses of different supporters so as not to raise any red flags at customs.
+
+We've already set aside two colleagues who know how to program the frequencies and configure basic encryption on the devices as soon as they arrive. We'll also order extra batteries and higher-gain antennas, because the original battery won't last through an entire night of operation. If any packages get held up, we'll absorb the loss and repurchase them without wasting the rest of the batch."
+initial_money = -10000
+rec_money = -1000
+rec_defense = 500
+rec_logistics = 700
+projected_money = 2
+projected_defense = 3
+projected_logistics = 4
+metadata/_custom_type_script = "uid://sijqn4evcbk"

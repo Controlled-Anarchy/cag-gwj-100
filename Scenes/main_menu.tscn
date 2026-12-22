@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://dyktu1bwqygp5"]
+
+[ext_resource type="Script" uid="uid://b18yj6g1r35m" path="res://src/Nodes/main_menu.gd" id="1_28flt"]
+[ext_resource type="Texture2D" uid="uid://bgybb6larcw0u" path="res://Assets/PartyLogo.png" id="2_48xlc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_48xlc"]
+bg_color = Color(0.92941177, 0.85882354, 0.6039216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+expand_margin_left = 8.0
+
+[node name="MainMenu" type="Control" unique_id=408285773 node_paths=PackedStringArray("start_game")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_28flt")
+start_game = NodePath("Button")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=595036189]
+modulate = Color(1, 0.66999996, 0.66999996, 0.73333335)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -256.0
+offset_top = -256.0
+offset_right = 256.0
+offset_bottom = 256.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_48xlc")
+
+[node name="Button" type="Button" parent="." unique_id=1616159655]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.82
+anchor_right = 0.5
+anchor_bottom = 0.87
+offset_left = -20.0
+offset_top = -4.0
+offset_right = 20.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_48xlc")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_48xlc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_48xlc")
+text = "Viva la Revolution!"
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1800934568]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.25
+anchor_top = 0.1
+anchor_right = 0.75
+anchor_bottom = 0.27
+offset_left = -0.5
+offset_right = 0.5
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 48
+bbcode_enabled = true
+text = "[color=red][outline_size=8][outline_color=black]Comrade[/outline_color]
+[color=black][outline_color=red]Treasurer"
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1106569704]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

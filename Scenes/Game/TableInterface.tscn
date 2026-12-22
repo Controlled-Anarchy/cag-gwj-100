@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://h4j44k8hewuj"]
+
+[ext_resource type="Script" uid="uid://86w0sxgwh1xk" path="res://src/Nodes/Ui/table_interface.gd" id="1_5qj3o"]
+[ext_resource type="Texture2D" uid="uid://bhwo7qppv1klw" path="res://Assets/TableBackground.png" id="1_pls0t"]
+[ext_resource type="PackedScene" uid="uid://bxu4diujwe5rh" path="res://Scenes/Ui/ProjectFolderInteractible.tscn" id="2_5qj3o"]
+[ext_resource type="PackedScene" uid="uid://be1lcuaua651o" path="res://Scenes/Ui/BriefcaseInteractible.tscn" id="3_ojjrl"]
+[ext_resource type="Shader" uid="uid://ormvquxnn2wy" path="res://Shaders/bg_blur_shader.gdshader" id="5_5qj3o"]
+[ext_resource type="PackedScene" uid="uid://c3tw0wof8w5p7" path="res://StatsDisplay.tscn" id="6_ojjrl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ojjrl"]
+bg_color = Color(0.13771024, 0.20340917, 0.07611964, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+expand_margin_left = 4.0
+expand_margin_right = 4.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5qj3o"]
+shader = ExtResource("5_5qj3o")
+shader_parameter/blur = 3.5
+
+[node name="TableInterface" type="Control" unique_id=1348425586 node_paths=PackedStringArray("project_1", "project_2", "project_3", "project_4", "tabs_container", "blur_filter", "finish_cycle")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5qj3o")
+project_1 = NodePath("NewProjects/ProposedProject")
+project_2 = NodePath("NewProjects/ProposedProject2")
+project_3 = NodePath("NewProjects/ProposedProject3")
+project_4 = NodePath("NewProjects/ProposedProject4")
+tabs_container = NodePath("Tabs")
+blur_filter = NodePath("Blur")
+finish_cycle = NodePath("FinishBudget")
+
+[node name="BgTexture" type="TextureRect" parent="." unique_id=1125879433]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_pls0t")
+
+[node name="NewProjects" type="HBoxContainer" parent="." unique_id=1468116698]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -279.0
+offset_top = 20.0
+offset_right = 279.0
+offset_bottom = 276.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="ProposedProject" parent="NewProjects" unique_id=1467498095 instance=ExtResource("2_5qj3o")]
+layout_mode = 2
+
+[node name="ProposedProject2" parent="NewProjects" unique_id=1178904169 instance=ExtResource("2_5qj3o")]
+layout_mode = 2
+
+[node name="ProposedProject3" parent="NewProjects" unique_id=1873602547 instance=ExtResource("2_5qj3o")]
+layout_mode = 2
+
+[node name="ProposedProject4" parent="NewProjects" unique_id=566983923 instance=ExtResource("2_5qj3o")]
+layout_mode = 2
+
+[node name="ExistingProjects" type="Control" parent="." unique_id=1007881149]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BriefcaseInteractible" parent="." unique_id=1043500981 instance=ExtResource("3_ojjrl")]
+visible = false
+layout_mode = 0
+offset_left = 379.0
+offset_top = 19.0
+offset_right = 379.0
+offset_bottom = 19.0
+
+[node name="Tabs" type="HBoxContainer" parent="." unique_id=1481788665]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.425
+anchor_top = 0.263
+anchor_right = 0.45
+anchor_bottom = 0.272
+offset_left = -0.6000061
+offset_top = -1.4240112
+offset_right = 6.1035156e-05
+offset_bottom = -0.25601196
+mouse_filter = 2
+theme_override_constants/separation = 12
+
+[node name="StatsDisplay" parent="." unique_id=411588025 instance=ExtResource("6_ojjrl")]
+layout_mode = 1
+anchor_left = 0.05
+anchor_top = 0.105
+anchor_right = 0.185
+anchor_bottom = 0.105
+offset_right = 54.0
+offset_bottom = 200.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="FinishBudget" type="Button" parent="." unique_id=570132543]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.897
+anchor_right = 0.5
+anchor_bottom = 0.943
+offset_left = -92.0
+offset_top = -8.0
+offset_right = 92.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_ojjrl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ojjrl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ojjrl")
+text = "Establish the Budget"
+
+[node name="Blur" type="ColorRect" parent="." unique_id=1734296170]
+material = SubResource("ShaderMaterial_5qj3o")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)

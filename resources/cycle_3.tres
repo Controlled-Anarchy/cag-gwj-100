@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DayProjectContainer" format=3 uid="uid://d0ho6xvtvkxet"]
+
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="1_uxg61"]
+[ext_resource type="Resource" uid="uid://clgvmwqwxtlvw" path="res://resources/projects/C3_TrainingCenter.tres" id="2_fnsvf"]
+[ext_resource type="Resource" uid="uid://spmcmq8n02b5" path="res://resources/projects/C3_ConvoyRaid.tres" id="3_fcnbx"]
+[ext_resource type="Resource" uid="uid://dpnhm12dn3w1e" path="res://resources/projects/C3_Brigade.tres" id="4_65brm"]
+[ext_resource type="Resource" uid="uid://b8xf33xwfvbg" path="res://resources/projects/C3_OfflineMesh.tres" id="5_vqekw"]
+[ext_resource type="Script" uid="uid://d7m4j3knn8n5" path="res://src/resources/day_project_container.gd" id="5_wcxb2"]
+
+[resource]
+script = ExtResource("5_wcxb2")
+projects = Array[ExtResource("1_uxg61")]([ExtResource("2_fnsvf"), ExtResource("3_fcnbx"), ExtResource("4_65brm"), ExtResource("5_vqekw")])
+metadata/_custom_type_script = "uid://d7m4j3knn8n5"

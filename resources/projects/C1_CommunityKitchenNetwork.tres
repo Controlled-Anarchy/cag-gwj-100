@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://chfvwypfbe1b"]
+
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_gjc0g"]
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_d7rtg"]
+
+[sub_resource type="Resource" id="Resource_ojjrl"]
+script = ExtResource("1_gjc0g")
+news_title = "Local Organization Creates Kitchen"
+news_content = "A local political committee has organized a community kitchen to serve the people of Vila Operária. Many have already benefitted from it despite rumors of it's politically radical roots."
+metadata/_custom_type_script = "uid://ckdh7fwxlea5g"
+
+[resource]
+script = ExtResource("2_d7rtg")
+project_name = "Form a Community Kitchen Network"
+project_short_name = "Community Kitchens"
+cycle_number = 1
+project_description = "Comrade treasurer, families in Vila Operária, a small city in a poor, rural region in the West of the country, are forced to choose between meals and fueling their vehicles. Due to the city’s remote location in the mountains, the oil companies have raised the prices beyond what any ordinary farmer or textile worker could be expected to afford. A local movement to form a mutual aid kitchen has organized with great success, and we believe the Party can connect them with a larger network of similar kitchens across the region. 
+The Party’s investment will not only help the people of Vila Operária, but also connect them to the larger movement and provide a center for Party activity in the region. It requires only a small investment of initial funds for pots, pans, and other basic supplies, but will pay dividends in immaterial bonuses. No one fights on an empty stomach, Comrade, and this will help the people see that."
+initial_money = -1500
+rec_defense = 100
+rec_logistics = 1000
+rec_popularity = 1000
+projected_money = 5
+projected_defense = 3
+projected_logistics = 4
+projected_popularity = 4
+news_stories = Array[ExtResource("1_gjc0g")]([SubResource("Resource_ojjrl")])
+metadata/_custom_type_script = "uid://sijqn4evcbk"

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Project" format=3 uid="uid://cnrpbvlfb2kpf"]
+
+[ext_resource type="Script" uid="uid://ckdh7fwxlea5g" path="res://src/resources/news_story.gd" id="1_lp1fi"]
+[ext_resource type="Script" uid="uid://sijqn4evcbk" path="res://src/resources/project.gd" id="2_mrgic"]
+
+[sub_resource type="Resource" id="Resource_d7rtg"]
+script = ExtResource("1_lp1fi")
+news_title = "Craftsman's Guild Promotes Local Artisans"
+news_content = "A local group has organized a Craftsman's Guild, allowing artisans to sell their wares directly to consumers. Many community members have already commented on the high quality of goods purchased through the Guild."
+metadata/_custom_type_script = "uid://ckdh7fwxlea5g"
+
+[resource]
+script = ExtResource("2_mrgic")
+project_name = "Facilitating the Sale of Artisan Goods"
+project_short_name = "Artisan Goods"
+cycle_number = 1
+project_description = "Comrade, we need to create new revenue streams for the Party. Our membership is a talented core of artisans, craftsmen, tradespeople, and workers, and with their help and expertise, we can sell goods through the Party of higher quality and lower price than anything available in the stores. 
+
+This proposal includes only an initial budget to establish a Craftsman’s Guild associated with the Party, while funding the initial purchase of supplies to facilitate a self-sustaining enterprise to ensure the Party’s success for the future. Our movement is being built by skilled workers, and this gives us a wonderful opportunity to fund them."
+initial_money = -7500
+rec_money = 15000
+rec_logistics = 100
+rec_popularity = 100
+projected_money = 5
+projected_logistics = 3
+projected_popularity = 3
+news_stories = Array[ExtResource("1_lp1fi")]([SubResource("Resource_d7rtg")])
+metadata/_custom_type_script = "uid://sijqn4evcbk"

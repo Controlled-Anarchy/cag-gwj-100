@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://c3tw0wof8w5p7"]
+
+[ext_resource type="Script" uid="uid://dp7xn126nxl5" path="res://src/Nodes/Ui/stats_display.gd" id="1_pniw7"]
+[ext_resource type="Texture2D" uid="uid://7t658ke0v8hj" path="res://Assets/SharedSprites/CoinSprite.png" id="1_yv8xq"]
+[ext_resource type="Texture2D" uid="uid://6om22a6syj78" path="res://Assets/SharedSprites/ShieldSprite.png" id="2_pniw7"]
+[ext_resource type="Texture2D" uid="uid://6j15nr25yk4h" path="res://Assets/SharedSprites/TruckSprite.png" id="3_ot6u3"]
+[ext_resource type="Texture2D" uid="uid://ddlcdvga50xr3" path="res://Assets/SharedSprites/HeartSprite.png" id="4_8bcsb"]
+
+[node name="StatsDisplay" type="VBoxContainer" unique_id=411588025 node_paths=PackedStringArray("year_label", "money_label", "defense_label", "logistics_label", "popularity_label")]
+anchors_preset = -1
+theme_override_constants/separation = 14
+script = ExtResource("1_pniw7")
+year_label = NodePath("Label")
+money_label = NodePath("VBoxContainer/Money")
+defense_label = NodePath("VBoxContainer2/Defense")
+logistics_label = NodePath("VBoxContainer3/Logistics")
+popularity_label = NodePath("VBoxContainer4/Popularity")
+
+[node name="Label" type="Label" parent="." unique_id=896154436]
+layout_mode = 2
+text = "Year 1"
+
+[node name="VBoxContainer" type="HBoxContainer" parent="." unique_id=766102657]
+layout_mode = 2
+tooltip_text = "The amount of money the Party currently has."
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer" unique_id=1053892413]
+layout_mode = 2
+texture = ExtResource("1_yv8xq")
+stretch_mode = 3
+
+[node name="Money" type="Label" parent="VBoxContainer" unique_id=1596131314]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+
+[node name="VBoxContainer2" type="HBoxContainer" parent="." unique_id=1610770277]
+layout_mode = 2
+tooltip_text = "The number of fighters and defended locations the Party has."
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer2" unique_id=1921392310]
+layout_mode = 2
+texture = ExtResource("2_pniw7")
+stretch_mode = 3
+
+[node name="Defense" type="Label" parent="VBoxContainer2" unique_id=1172146947]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+
+[node name="VBoxContainer3" type="HBoxContainer" parent="." unique_id=1493305832]
+layout_mode = 2
+tooltip_text = "The number of drivers and connected nodes across the Party's territories."
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer3" unique_id=1344256244]
+layout_mode = 2
+texture = ExtResource("3_ot6u3")
+stretch_mode = 3
+
+[node name="Logistics" type="Label" parent="VBoxContainer3" unique_id=1136991516]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+
+[node name="VBoxContainer4" type="HBoxContainer" parent="." unique_id=637371309]
+layout_mode = 2
+tooltip_text = "The approximate number of supporters across the country and beyond. Each supporter generates money every year. "
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer4" unique_id=823167135]
+layout_mode = 2
+texture = ExtResource("4_8bcsb")
+stretch_mode = 3
+
+[node name="Popularity" type="Label" parent="VBoxContainer4" unique_id=298351096]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
